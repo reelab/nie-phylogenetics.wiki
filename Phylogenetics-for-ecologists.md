@@ -1,6 +1,6 @@
-# Phylogenetics for ecological research
+# Syllabus
 
-# Working with DNA sequence data
+## Working with DNA sequence data
 
 Topics:
 
@@ -12,7 +12,7 @@ Software:
 * [UGENE](http://ugene.net/download.html)
 
 
-# Tree inference: maximum likelihood
+## Tree inference: maximum likelihood
 
 Topics:
 
@@ -27,6 +27,6 @@ Software:
 * [Tree Illustrator](http://rawgit.com/OpenTreeOfLife/tree-illustrator/master/stylist/stylist.html)
 * [iTOL](http://itol.embl.de/)
 
-# Bayesian inference: MrBayes
+## Bayesian inference: MrBayes
 
-# Bayesian inference: BEAST
+## Bayesian inference: BEAST
