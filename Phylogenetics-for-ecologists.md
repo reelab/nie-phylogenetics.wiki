@@ -1,5 +1,13 @@
 # Syllabus
 
+## Introduction
+
+Lecture/Discussion
+* Why is phylogeny useful for ecology?
+
+Computer exercises
+* installing needed software
+
 ## Working with DNA sequence data
 
 Topics:
