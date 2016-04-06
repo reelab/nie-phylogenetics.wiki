@@ -1,7 +1,9 @@
-This assumes you are running Windows.
+# Installing Python on Windows
 
-### Download the [Miniconda Python distribution](http://conda.pydata.org/miniconda.html)
-
-We will use Python 2.7 for Windows:
+We will use [Miniconda](http://conda.pydata.org/miniconda.html), a free Python distribution that provides many scientific libraries.
 
 https://repo.continuum.io/miniconda/Miniconda-latest-Windows-x86_64.exe
+
+Run the EXE file and accept the license and default installation options. ([More information...](http://conda.pydata.org/docs/install/quick.html#windows-miniconda-install))
+
+Open a command prompt. For example, click *Start - Run - Command Prompt* or type `command` into Cortana, and select the first option.
