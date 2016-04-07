@@ -65,13 +65,13 @@ Computer exercise:
 
 * MrBayes
 
-# Bayesian inference: molecular clocks
+# Bayesian inference: molecular clocks and clade age estimation
 
 Lecture/discussion:
 
 * molecular clocks: theory and practice
 * relaxed molecular clock models
-* fossil calibrations
+* using fossils as calibrations for clade age estimation
 
 Computer exercise:
 
