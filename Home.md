@@ -19,7 +19,10 @@ Lecture/discussion
 	* community assembly
 	* conservation
 
-Computer exercises
+Computer exercises:
+
+* install UGENE
+* install Python
 
 # Working with DNA sequence data
 
@@ -51,6 +54,25 @@ Viewing trees:
 * [Tree Illustrator](http://rawgit.com/OpenTreeOfLife/tree-illustrator/master/stylist/stylist.html)
 * [iTOL](http://itol.embl.de/)
 
-# Bayesian inference: MrBayes
+# Bayesian inference
 
-# Bayesian inference: BEAST
+Lecture/discussion:
+
+* maximum likelihood vs Bayesian inference
+* priors for phylogenetic parameters
+
+Computer exercise:
+
+* MrBayes
+
+# Bayesian inference: molecular clocks
+
+Lecture/discussion:
+
+* molecular clocks: theory and practice
+* relaxed molecular clock models
+* fossil calibrations
+
+Computer exercise:
+
+* BEAST
