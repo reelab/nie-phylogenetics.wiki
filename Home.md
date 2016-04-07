@@ -76,3 +76,20 @@ Lecture/discussion:
 Computer exercise:
 
 * BEAST
+
+# The comparative method
+
+Lecture/discussion:
+
+* models of continuous trait evolution
+
+    * Brownian motion
+    * Ornstein-Uhlenbeck process
+
+* correlated evolution: independent contrasts
+
+# Phylogeny and community ecology
+
+Lecture/discussion:
+
+* metrics for phylogenetic relatedness within and between communities
