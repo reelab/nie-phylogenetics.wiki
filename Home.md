@@ -93,3 +93,7 @@ Lecture/discussion:
 Lecture/discussion:
 
 * metrics for phylogenetic relatedness within and between communities
+
+Computer exercise:
+
+* Dendropy
