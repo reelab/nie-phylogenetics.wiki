@@ -85,8 +85,13 @@ Lecture/discussion:
 
     * Brownian motion
     * Ornstein-Uhlenbeck process
+    * phylogenetic signal: Pagel's λ, Blomberg's K
 
 * correlated evolution: independent contrasts
+
+Computer exercise:
+
+* independent contrasts and phylogenetic signal in R
 
 # Phylogeny and community ecology
 
@@ -96,4 +101,4 @@ Lecture/discussion:
 
 Computer exercise:
 
-* Dendropy
+* community relatedness in Dendropy
