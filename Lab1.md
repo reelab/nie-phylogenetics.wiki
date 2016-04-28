@@ -1,0 +1,55 @@
+# Lab 1: Introduction to Handling Phylogenetic Data
+
+![](http://bigtreestrategies.com/wp-content/uploads/2011/07/BigTree.jpg)
+
+## Introduction
+
+DNA sequences are the raw data most commonly used reconstruct phylogeny. Here we will learn how to search for and download public data in GenBank. Specifically, we will learn how to:
+
+- Search the NCBI databases by taxon and other identifiers
+- Use search limits
+- Perform BLAST searches
+- Download sequences
+
+
+## Obtaining sequence data from GenBank
+
+[**GenBank**](http://www.ncbi.nlm.nih.gov/Genbank/index.html) is a public database for genetic sequence data. It is part of the USA [National Center for Biotechnology information (NCBI)](http://www.ncbi.nlm.nih.gov/), which provides several linked databases for proteins, literature, taxonomy, etc.
+
+### 1. Searching by taxon
+
+We will look for nucleotide sequences of [_Acer triflorum_](https://en.wikipedia.org/wiki/Acer_triflorum), a beautiful tree native to northeastern China and Korea (and planted just outside).
+
+* Go to the GenBank nucleotide database page: http://www.ncbi.nlm.nih.gov/nuccore
+* Enter `Acer triflorum[Organism]` in the search field and click __Search__.
+
+You will see a list of sequence records:
+
+![](https://dl.dropboxusercontent.com/s/g8wujmv3pj0b6uq/genbank-1.png)
+
+Click the first link [Acer triflorum chloroplast tRNA-Leu gene (partial) for transfer RNA-Leu and trnL-trnF intergenic spacer, isolate acc. 3](http://www.ncbi.nlm.nih.gov/nuccore/AJ413059.1) to bring up the full sequence record, including its source publication:
+
+> Pfosser et al. 2002. [The origin of species of _Acer_ (Sapindaceae) endemic to Ullung Island, Korea.](http://www.jstor.org.proxy.uchicago.edu/stable/3093876) Systematic Botany 27:351-367.
+
+The sequence is of an intergenic spacer from the chloroplast genome that is commonly used in plant phylogenetics. We will use it as starting point to discover how _Acer triflorum_ is related to other species of _Acer_.
+
+### 2. Finding related sequences using BLAST
+
+[BLAST (Basic Local Alignment Search Tool)](http://blast.ncbi.nlm.nih.gov) is the standard method for finding similar (closely related) sequences from one or more candidate (query) sequences.
+
+![](https://dl.dropboxusercontent.com/s/ay16142mwt5qj9u/genbank-2.png)
+
+From the [sequence record page](http://www.ncbi.nlm.nih.gov/nuccore/AJ413059.1), click __Run BLAST__ to search GenBank for sequences similar to this one.
+
+![](https://dl.dropboxusercontent.com/s/6mz130xq4u5b55l/blast.png)
+
+BLAST queries take many options. For now, the only one to note is __Program Selection__. For phylogenetic relationships across species and higher taxa, we want to find sequences that have informative variation. So we want to use the __`blastn`__ program, which is designed to find relatively dissimlar sequences. (By contrast, __`megablast`__ is designed to find nearly identical sequences to the query.)
+
+Click __BLAST__ to run the search.
+
+---
+### Note on GenBank Accession Numbers
+
+The GenBank [__accession number__](http://www.ncbi.nlm.nih.gov/Sequin/acc.html) be very useful when you want a particular set of sequences (e.g. from the same study). You can specify a range of consecutive accession numbers between 2 endpoints like this: `U70192:U70194`..
+
+---
