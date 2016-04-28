@@ -11,7 +11,6 @@ DNA sequences are the raw data most commonly used reconstruct phylogeny. Here we
 - Perform BLAST searches
 - Download sequences
 
-
 ## Obtaining sequence data from GenBank
 
 [**GenBank**](http://www.ncbi.nlm.nih.gov/Genbank/index.html) is a public database for genetic sequence data. It is part of the USA [National Center for Biotechnology information (NCBI)](http://www.ncbi.nlm.nih.gov/), which provides several linked databases for proteins, literature, taxonomy, etc.
@@ -48,8 +47,9 @@ BLAST queries take many options. For now, the only one to note is __Program Sele
 Click __BLAST__ to run the search.
 
 ---
-### Note on GenBank Accession Numbers
 
-The GenBank [__accession number__](http://www.ncbi.nlm.nih.gov/Sequin/acc.html) be very useful when you want a particular set of sequences (e.g. from the same study). You can specify a range of consecutive accession numbers between 2 endpoints like this: `U70192:U70194`..
+#### Note on GenBank Accession Numbers
+
+The GenBank [__accession number__](http://www.ncbi.nlm.nih.gov/Sequin/acc.html) is the primary unique identifier for sequence records. You can specify a range of consecutive accession numbers between 2 endpoints like this: `U70192:U70194`. This can be useful for quickly downloading a set of sequences from a particular study.
 
 ---
