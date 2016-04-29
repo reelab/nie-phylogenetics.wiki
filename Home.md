@@ -68,13 +68,13 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 
 ## 5. Bayesian inference: molecular clocks and clade age estimation
 
-Lecture/discussion:
+### Lecture/discussion
 
 * molecular clocks: theory and practice
 * relaxed molecular clock models
 * using fossils as calibrations for clade age estimation
 
-Computer exercise:
+### Computer exercises
 
 * BEAST
 
