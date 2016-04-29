@@ -22,7 +22,10 @@ Lecture/discussion [slides](https://dl.dropboxusercontent.com/s/961ysfu9qbu7m7i/
 
 Computer exercises:
 
-* software installation: [UGENE](Installing-UGENE.md), [Python](Installing-Python.md)
+* software installation:
+
+	* [UGENE](Installing-UGENE)
+	* [Python](Installing-Python)
 
 # Working with DNA sequence data
 
