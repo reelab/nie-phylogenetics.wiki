@@ -17,7 +17,8 @@ Lecture/discussion [slides](https://dl.dropboxusercontent.com/s/961ysfu9qbu7m7i/
 * basic concepts and terminology
 
     * relatedness
-	
+	* monophyly
+	* homology
 
 Computer exercises:
 
