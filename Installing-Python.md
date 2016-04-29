@@ -12,7 +12,7 @@ Run the EXE file and accept the license and default installation options. For mo
 
 Open a command prompt. For example, click *Start - Command Prompt* or type `command` into Cortana, and select the first option. Run the command
 
-    conda install scipy biopython lxml ipython jupyter
+    conda install matplotlib scipy biopython lxml ipython jupyter pil
 
 This may take several minutes.
 

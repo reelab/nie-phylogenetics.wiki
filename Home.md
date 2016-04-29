@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 The course will provide an introduction to phylogenetic methods, emphasizing their application to ecological research. The main topics will cover:
 
@@ -9,7 +9,7 @@ The course will provide an introduction to phylogenetic methods, emphasizing the
 
 The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, and 75--90 minutes of hands-on computer exercises and tutorials.
 
-# Introduction: why phylogenetics?
+## 1. Introduction: why phylogenetics?
 
 ### Lecture/discussion ([slides](https://dl.dropboxusercontent.com/s/961ysfu9qbu7m7i/introduction.pdf))
 
@@ -20,55 +20,53 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 	* monophyly
 	* homology
 
-### Computer exercises:
+### Computer exercises
 
 * software installation:
 
 	* [UGENE](Installing-UGENE)
 	* [Python](Installing-Python)
 
-# Working with DNA sequence data
+* finding and downloading sequence data from Genbank
 
-Topics:
+
+## 2. Tree inference: basic concepts
+
+### Lecture/discussion
+
+* orthology
+* optimality criteria
+* models of sequence evolution
+* heuristic search strategies
+
+### Computer exercises
 
 * sequence alignment
-* getting sequence data from Genbank
-* models of sequence evolution
+* maximum-likelihood tree inference
 
-Software:
+## 3. Tree inference: clade support
 
-* [UGENE](http://ugene.net/download.html)
-
-
-# Tree inference: maximum likelihood
-
-Topics:
+### Lecture/discussion
 
 * bootstrapping
-* tree visualization
+* introduction to Bayesian inference: MCMC
 
-Software:
+### Computer exercises
 
-* RAxML
+* maximum-likelihood inference of partitioned (multi-gene) data
 
-Viewing trees:
+## 4. Bayesian inference
 
-* [FigTree](http://tree.bio.ed.ac.uk/software/figtree/)
-* [Tree Illustrator](http://rawgit.com/OpenTreeOfLife/tree-illustrator/master/stylist/stylist.html)
-* [iTOL](http://itol.embl.de/)
-
-# Bayesian inference
-
-Lecture/discussion:
+### Lecture/discussion
 
 * maximum likelihood vs Bayesian inference
 * priors for phylogenetic parameters
 
-Computer exercise:
+### Computer exercises
 
 * MrBayes
 
-# Bayesian inference: molecular clocks and clade age estimation
+## 5. Bayesian inference: molecular clocks and clade age estimation
 
 Lecture/discussion:
 
@@ -80,9 +78,9 @@ Computer exercise:
 
 * BEAST
 
-# The comparative method
+## 6. The comparative method
 
-Lecture/discussion:
+### Lecture/discussion
 
 * models of continuous trait evolution
 
@@ -92,16 +90,16 @@ Lecture/discussion:
 
 * correlated evolution: independent contrasts
 
-Computer exercise:
+### Computer exercises
 
 * independent contrasts and phylogenetic signal in R
 
-# Phylogeny and community ecology
+## 7. Phylogeny and community ecology
 
-Lecture/discussion:
+### Lecture/discussion
 
 * metrics for phylogenetic relatedness within and between communities
 
-Computer exercise:
+### Computer exercises
 
 * community relatedness in Dendropy
