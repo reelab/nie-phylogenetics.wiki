@@ -11,13 +11,13 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 
 # Introduction: why phylogenetics?
 
-Lecture/discussion
+Lecture/discussion [slides](https://dl.dropboxusercontent.com/s/961ysfu9qbu7m7i/introduction.pdf)
 
+* significance to biology
 * basic concepts and terminology
-* applications to ecological research
 
-	* community assembly
-	* conservation
+    * relatedness
+	
 
 Computer exercises:
 
