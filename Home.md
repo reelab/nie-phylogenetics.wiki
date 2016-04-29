@@ -37,7 +37,7 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 * orthology
 * optimality criteria
 * models of sequence evolution
-* heuristic search strategies
+* search strategies
 
 ### Computer exercises
 
