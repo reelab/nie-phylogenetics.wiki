@@ -14,6 +14,7 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 ### Lecture/discussion ([slides](https://dl.dropboxusercontent.com/s/961ysfu9qbu7m7i/introduction.pdf))
 
 * significance to biology
+* evidence for common ancestry
 * basic concepts and terminology
 
     * relatedness
@@ -49,18 +50,19 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 ### Lecture/discussion
 
 * bootstrapping
-* introduction to Bayesian inference: MCMC
+* introduction to Bayesian inference
 
 ### Computer exercises
 
 * maximum-likelihood inference of partitioned (multi-gene) data
+* bootstrapping
 
 ## 4. Bayesian inference
 
 ### Lecture/discussion
 
 * maximum likelihood vs Bayesian inference
-* priors for phylogenetic parameters
+* Markov Chain Monte Carlo (MCMC)
 
 ### Computer exercises
 
