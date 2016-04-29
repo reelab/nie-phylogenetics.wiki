@@ -10,7 +10,19 @@ Run the EXE file and accept the license and default installation options. For mo
 
 ### 2. Install scientific Python packages
 
-Open a command prompt. For example, click *Start - Command Prompt* or type `command` into Cortana, and select the first option.
+Open a command prompt. For example, click *Start - Command Prompt* or type `command` into Cortana, and select the first option. Run the command
 
-    pip install biopython lxml dendropy scipy
+    conda install scipy biopython lxml ipython jupyter
 
+This may take several minutes.
+
+### 3. Install phylogenetics packages
+
+[Dendropy](http://www.dendropy.org/) is a library for manipulating phylogenetic trees and data. To install, run
+
+	pip install dendropy
+
+
+[Ivy](https://github.com/rhr/ivy) is a library I wrote myself for interactively visualizing trees. To install, run
+
+	pip install https://github.com/rhr/ivy/archive/master.zip

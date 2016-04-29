@@ -6,4 +6,4 @@ and follow instructions.
 
 ## Download BEAST
 
-For Windows: https://github.com/CompEvol/beast2/releases/download/v2.4.0/BEAST.v2.4.0.Windows.zip
+For Windows: https://github.com/CompEvol/beast2/releases/download/v2.4.1/BEAST.v2.4.1.Windows.zip
