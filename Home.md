@@ -11,7 +11,7 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 
 # Introduction: why phylogenetics?
 
-Lecture/discussion [slides](https://dl.dropboxusercontent.com/s/961ysfu9qbu7m7i/introduction.pdf)
+### Lecture/discussion [slides](https://dl.dropboxusercontent.com/s/961ysfu9qbu7m7i/introduction.pdf)
 
 * significance to biology
 * basic concepts and terminology
@@ -20,7 +20,7 @@ Lecture/discussion [slides](https://dl.dropboxusercontent.com/s/961ysfu9qbu7m7i/
 	* monophyly
 	* homology
 
-Computer exercises:
+### Computer exercises:
 
 * software installation:
 
