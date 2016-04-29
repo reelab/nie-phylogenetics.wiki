@@ -22,8 +22,7 @@ Lecture/discussion [slides](https://dl.dropboxusercontent.com/s/961ysfu9qbu7m7i/
 
 Computer exercises:
 
-* install UGENE
-* install Python
+* software installation: [UGENE](Installing-UGENE.md), [Python](Installing-Python.md)
 
 # Working with DNA sequence data
 
@@ -31,6 +30,7 @@ Topics:
 
 * sequence alignment
 * getting sequence data from Genbank
+* models of sequence evolution
 
 Software:
 
@@ -41,13 +41,12 @@ Software:
 
 Topics:
 
-* models of sequence evolution
 * bootstrapping
 * tree visualization
 
 Software:
 
-* RAxML via the [CIPRES portal](https://www.phylo.org/)
+* RAxML
 
 Viewing trees:
 
