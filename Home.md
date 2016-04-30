@@ -23,10 +23,7 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 
 ### Computer exercises
 
-* software installation:
-
-	* [UGENE](Installing-UGENE)
-	* [Python](Installing-Python)
+* software installation: UGENE and Python ([see instructions](Software-we-will-use))
 
 * finding and downloading sequence data from Genbank
 
