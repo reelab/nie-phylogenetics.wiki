@@ -13,7 +13,7 @@ https://dl.dropboxusercontent.com/s/pg92nzoxnjbcp7h/ugene-1.22.0-win-x86-64-full
 
 ## Python
 
-[Python](https://www.python.org) is an easy-to-learn programming language with wide use, including scientific data analysis.
+[Python](https://www.python.org) is an easy-to-learn, general programming language with wide use in scientific data analysis.
 
 We will use [Miniconda](http://conda.pydata.org/miniconda.html), a free Python distribution that provides many scientific libraries.
 
@@ -49,6 +49,8 @@ This may take several minutes.
 
 ## BEAST
 
+[BEAST](http://beast.bio.ed.ac.uk/) is a program for Bayesian phylogenetic analysis, especially of molecular clocks and clade age (divergence time) estimation. It is written in Java.
+
 ### Install Java (if needed)
 
 http://java.com/en/download/ or 한글: http://java.com/ko/download/
@@ -59,7 +61,7 @@ and follow instructions.
 
 For Windows: https://github.com/CompEvol/beast2/releases/download/v2.4.1/BEAST.v2.4.1.Windows.zip
 
-Extract the BEAST folder, placing it in your working directory for this course (e.g., `C:/Users/PC/phylogenetics`).
+Extract the BEAST folder and place it in your working directory for this course (e.g., `C:/Users/PC/phylogenetics`).
 
 
 ---
