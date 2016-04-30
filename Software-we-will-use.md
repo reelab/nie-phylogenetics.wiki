@@ -8,6 +8,9 @@ Here is a local copy of the Windows installer (faster download):
 
 https://dl.dropboxusercontent.com/s/pg92nzoxnjbcp7h/ugene-1.22.0-win-x86-64-full.exe
 
+
+---
+
 ## Python
 
 [Python](https://www.python.org) is an easy-to-learn programming language with wide use, including scientific data analysis.
@@ -40,3 +43,37 @@ This may take several minutes.
 [Ivy](https://github.com/rhr/ivy) is a library I wrote myself for interactively visualizing trees. To install, run:
 
 	pip install https://github.com/rhr/ivy/archive/master.zip
+
+
+---
+
+## BEAST
+
+### Install Java (if needed)
+
+http://java.com/en/download/ or 한글: http://java.com/ko/download/
+
+and follow instructions.
+
+### Download BEAST
+
+For Windows: https://github.com/CompEvol/beast2/releases/download/v2.4.1/BEAST.v2.4.1.Windows.zip
+
+Extract the BEAST folder, placing it in your working directory for this course (e.g., `C:/Users/PC/phylogenetics`).
+
+
+---
+
+## R
+
+[R](https://www.r-project.org) is a widely used programming language for statistical analysis.
+
+### Download and install R (basic files)
+
+https://cran.r-project.org/bin/windows/base/
+
+### Download and install R Studio
+
+R Studio is an integrated computing environment for R code.
+
+https://www.rstudio.com/products/rstudio/download/
