@@ -106,7 +106,7 @@ Next, save the file:
 
 ![](https://dl.dropboxusercontent.com/s/ghwv442prxqva8o/ugene-save-alignment.png)
 
-One last task for the day. The Genbank description line for our FASTA sequences is too verbose for most phylogeny reconstruction programs. We will use Python to clean up the file.
+One last task for the day. The Genbank description line for our FASTA sequences is too verbose for most phylogeny reconstruction programs. We will use Python to clean up the file, keeping only the species name and accession number in the description line.
 
 Use your text editor to create a file in your working directory named `clean_fasta.py`. In it, copy and paste this code:
 
@@ -122,6 +122,7 @@ for seq in SeqIO.parse('seqdump.txt', format='fasta'):
     seq.seq = seq.seq.ungap('-')
     cleaned.append(seq)
 
+# save our cleaned data to a new file
 SeqIO.write(cleaned, 'Acer-trnLF.fasta', format='fasta')
 ```
 
