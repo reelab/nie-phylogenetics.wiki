@@ -1,4 +1,4 @@
-# Lab 1: Introduction to Handling Phylogenetic Data
+# Lab 1: Introduction to DNA sequences and GenBank
 
 ![](http://bigtreestrategies.com/wp-content/uploads/2011/07/BigTree.jpg)
 
