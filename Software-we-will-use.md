@@ -1,6 +1,8 @@
+Please install the following software on your computer.
+
 ## UGENE
 
-[UGENE](http://ugene.net/) is a free bioinformatics system that provides a graphical user interface (GUI) for the analysis of molecular data.
+[__UGENE__](http://ugene.net/) is a free bioinformatics system that provides a graphical user interface (GUI) for the analysis of molecular data.
 
 > __NOTE:__ The download size is large, about 175 Mb. Once installed it uses about 1 Gb of disk space.
 
@@ -13,7 +15,7 @@ https://dl.dropboxusercontent.com/s/pg92nzoxnjbcp7h/ugene-1.22.0-win-x86-64-full
 
 ## Python
 
-[Python](https://www.python.org) is an easy-to-learn, general programming language with wide use in scientific data analysis.
+[__Python__](https://www.python.org) is an easy-to-learn, general programming language with wide use in scientific data analysis.
 
 We will use [Miniconda](http://conda.pydata.org/miniconda.html), a free Python distribution that provides many scientific libraries.
 
@@ -47,9 +49,15 @@ This may take several minutes.
 
 ---
 
+## raxmlGUI
+
+[__raxmlGUI__](https://sites.google.com/site/raxmlgui/) is a graphical front-end to [__RAxML__](http://sco.h-its.org/exelixis/web/software/raxml/index.html), currently the fastest program for maximum-likelihood tree inference, especially for very large data sets.
+
+---
+
 ## BEAST
 
-[BEAST](http://beast.bio.ed.ac.uk/) is a program for Bayesian phylogenetic analysis, especially of molecular clocks and clade age (divergence time) estimation. It is written in Java.
+[__BEAST__](http://beast.bio.ed.ac.uk/) is a program for Bayesian phylogenetic analysis, especially of molecular clocks and clade age (divergence time) estimation. It is written in Java.
 
 ### Install Java (if needed)
 
@@ -68,7 +76,7 @@ Extract the BEAST folder and place it in your working directory for this course 
 
 ## R
 
-[R](https://www.r-project.org) is a widely used programming language for statistical analysis.
+[__R__](https://www.r-project.org) is a widely used programming language for statistical analysis. It is popular for phylogenetics.
 
 ### Download and install R (basic files)
 
@@ -76,6 +84,15 @@ https://cran.r-project.org/bin/windows/base/
 
 ### Download and install R Studio
 
-R Studio is an integrated computing environment for R code.
+__R Studio__ is an integrated computing environment for R code.
 
 https://www.rstudio.com/products/rstudio/download/
+
+
+---
+
+## Text Editor
+
+Phylogenetics, like all scientific computing, relies heavily on plain text files for storing data, analysis configurations, results, etc. Therefore it is essential to have a good text editor. There are many options.
+
+A popular choice for Windows is [Notepad++](https://notepad-plus-plus.org/).

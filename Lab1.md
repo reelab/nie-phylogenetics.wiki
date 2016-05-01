@@ -6,8 +6,7 @@
 
 DNA sequences are the raw data most commonly used reconstruct phylogeny. Here we will learn how to search for and download public data in GenBank. Specifically, we will learn how to:
 
-- Search the NCBI databases by taxon and other identifiers
-- Use search limits
+- Search the NCBI databases by taxon
 - Perform BLAST searches
 - Download sequences
 
@@ -28,7 +27,7 @@ You will see a list of sequence records:
 
 Click the first link [Acer triflorum chloroplast tRNA-Leu gene (partial) for transfer RNA-Leu and trnL-trnF intergenic spacer, isolate acc. 3](http://www.ncbi.nlm.nih.gov/nuccore/AJ413059.1) to bring up the full sequence record, including its source publication:
 
-> Pfosser et al. 2002. [The origin of species of _Acer_ (Sapindaceae) endemic to Ullung Island, Korea.](http://www.jstor.org.proxy.uchicago.edu/stable/3093876) Systematic Botany 27:351-367.
+> Pfosser et al. 2002. [The origin of species of _Acer_ (Sapindaceae) endemic to Ullung Island, Korea.](http://www.jstor.org.proxy.uchicago.edu/stable/3093876) Systematic Botany 27:351-367. [PDF](https://dl.dropboxusercontent.com/s/ht1nu2xpyyude76/Pfosser-et-al-2002-SystBot.pdf)
 
 The sequence is of an intergenic spacer from the chloroplast genome that is commonly used in plant phylogenetics. We will use it as starting point to discover how _Acer triflorum_ is related to other species of _Acer_.
 
