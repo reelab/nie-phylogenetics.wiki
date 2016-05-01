@@ -99,3 +99,31 @@ Spend a few minutes learning how to navigate the window: scrolling up and down, 
 Zoom out the fullest extent. Do you notice anything strange about the data? One sequence, for _Acer buergerianum_, is much longer than the rest.
 
 ![](https://dl.dropboxusercontent.com/s/k25lk9scne25xj3/ugene-view-seqdump.png)
+
+This is because the BLAST search returned the entire chloroplast genome for that species. For the time being, we will remove this sequence from our analysis. Select the sequence and delete it (`DEL`).
+
+Next, save the file:
+
+![](https://dl.dropboxusercontent.com/s/ghwv442prxqva8o/ugene-save-alignment.png)
+One last task for the day. The Genbank description line for our FASTA sequences is too verbose for most phylogeny reconstruction programs. We will use Python to clean up the file.
+
+Use your text editor to create a file in your working directory named `clean_fasta.py`. In it, copy and paste this code:
+
+```python
+from Bio import SeqIO
+
+cleaned = []
+for seq in SeqIO.parse('seqdump.txt', format='fasta'):
+    accession = seq.id.split('|')[-2].split('.')[0]
+    genus, species = seq.description.split('| ')[1].split()[:2]
+    seq.id = '_'.join([genus, species, accession])
+    seq.description = ''
+    seq.seq = seq.seq.ungap('-')
+    cleaned.append(seq)
+
+SeqIO.write(cleaned, 'Acer-trnLF.fasta', format='fasta')
+```
+
+Open a command prompt, navigate to your working folder, and run the script:
+
+	python clean_fasta.py
