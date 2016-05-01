@@ -31,7 +31,7 @@ Click the first link [Acer triflorum chloroplast tRNA-Leu gene (partial) for tra
 
 The sequence is of an intergenic spacer from the chloroplast genome that is commonly used in plant phylogenetics. We will use it as starting point to discover how _Acer triflorum_ is related to other species of _Acer_.
 
-### 2. Finding related sequences using BLAST
+### 2. Find related sequences using BLAST
 
 [BLAST (Basic Local Alignment Search Tool)](http://blast.ncbi.nlm.nih.gov) is the standard method for finding similar (closely related) sequences from one or more candidate (query) sequences.
 
@@ -49,6 +49,16 @@ Click __BLAST__ to run the search.
 
 #### Note on GenBank Accession Numbers
 
-The GenBank [__accession number__](http://www.ncbi.nlm.nih.gov/Sequin/acc.html) is the primary unique identifier for sequence records. You can specify a range of consecutive accession numbers between 2 endpoints like this: `U70192:U70194`. This can be useful for quickly downloading a set of sequences from a particular study.
+Notice that here, the BLAST query is not the DNA sequence itself, but only its __accession number__: `AJ413059.1`.
+
+The GenBank [__accession number__](http://www.ncbi.nlm.nih.gov/Sequin/acc.html) is the primary unique identifier for sequence records. It is usually given without the trailing decimal part (which indicates the version, and is incremented if the record is updated in the GenBank database). You can specify a range of consecutive accession numbers between 2 endpoints like this: `U70192:U70194`. This can be useful for quickly downloading a set of sequences from a particular study.
 
 ---
+
+### 3. Download the sequences
+
+When the BLAST results page has loaded, scroll to the __Descriptions__ section and click __Select all__.
+
+![]https://dl.dropboxusercontent.com/s/nsq4eyr0lyfyagh/blast-select-all.png
+
+
