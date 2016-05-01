@@ -59,6 +59,6 @@ The GenBank [__accession number__](http://www.ncbi.nlm.nih.gov/Sequin/acc.html) 
 
 When the BLAST results page has loaded, scroll to the __Descriptions__ section and click __Select all__.
 
-![]https://dl.dropboxusercontent.com/s/nsq4eyr0lyfyagh/blast-select-all.png
+![](https://dl.dropboxusercontent.com/s/nsq4eyr0lyfyagh/blast-select-all.png)
 
 
