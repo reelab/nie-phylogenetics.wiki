@@ -68,7 +68,7 @@ Click __Download__, choose __FASTA (complete sequence)__ (the default), and clic
 
 #### Note on the FASTA sequence format
 
-[FASTA](https://en.wikipedia.org/wiki/FASTA_format) is a simple and widely used text format for genetic sequence data. Sequences are represented by a *description*, followed by the sequence itself. For example, :
+[FASTA](https://en.wikipedia.org/wiki/FASTA_format) is a simple and widely used text format for genetic sequence data. Sequences are represented by a *description*, followed by the sequence itself. For example, our query sequence in FASTA format is:
 
 ```
 >gi|21388127|emb|AJ413059.1| Acer triflorum chloroplast tRNA-Leu gene (partial) for transfer RNA-Leu and trnL-trnF intergenic spacer, isolate acc. 3
@@ -87,3 +87,5 @@ GTCGGGATAGCTCAGCTGGTAGAGCAGAGGACTGAAAATCCTCGTGTC
 ```
 
 ---
+
+Open the file `seqdump.txt` in Notepad++ (or other text editor).
