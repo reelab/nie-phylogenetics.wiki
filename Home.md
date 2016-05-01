@@ -25,7 +25,7 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 
 * software installation: UGENE and Python ([see instructions](Software-we-will-use))
 
-* [introduction to DNA sequences and GenBank](Lab1)
+* [Lab 1: introduction to DNA sequences and GenBank](Lab1)
 
 
 ## 2. Tree inference: basic concepts
