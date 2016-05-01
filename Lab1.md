@@ -105,6 +105,7 @@ This is because the BLAST search returned the entire chloroplast genome for that
 Next, save the file:
 
 ![](https://dl.dropboxusercontent.com/s/ghwv442prxqva8o/ugene-save-alignment.png)
+
 One last task for the day. The Genbank description line for our FASTA sequences is too verbose for most phylogeny reconstruction programs. We will use Python to clean up the file.
 
 Use your text editor to create a file in your working directory named `clean_fasta.py`. In it, copy and paste this code:
