@@ -2,7 +2,9 @@
 
 ![](http://bigtreestrategies.com/wp-content/uploads/2011/07/BigTree.jpg)
 
->__To prepare for this lab, please install UGENE and Python, following [these instructions](Software-we-will-use).__
+## Preface
+
+__To prepare for this lab, please install UGENE and Python, following [these instructions](Software-we-will-use).__
 
 ## Introduction
 
