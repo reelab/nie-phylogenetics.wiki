@@ -2,6 +2,8 @@
 
 ![](http://bigtreestrategies.com/wp-content/uploads/2011/07/BigTree.jpg)
 
+	__To prepare for this lab, please install UGENE and Python, following [these instructions](Software-we-will-use).__
+
 ## Introduction
 
 DNA sequences are the raw data most commonly used reconstruct phylogeny. Here we will learn how to search for and download public data in GenBank. Specifically, we will learn how to:
