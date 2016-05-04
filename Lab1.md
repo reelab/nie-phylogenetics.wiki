@@ -159,3 +159,11 @@ Click __Align__. Now if you zoom out, you should see all the sequences aligned:
 Next __save the alignment__, choosing FASTA format, with a different file name, e.g. `Acer-trnLF.aln.fasta`.
 
 ![](https://dl.dropboxusercontent.com/s/ipnkcuauj80y42u/ugene-save-alignment-as.png)
+
+### 5. Infer a maximum-likelihood tree with PhyML
+
+Select _Actions ➞ Tree ➞ Build Tree_. For _Tree building method_ choose __PhyML__. For _Substitution model_ choose __GTR__. For _Display Options_ choose __Display tree in new window__.
+
+![](https://dl.dropboxusercontent.com/s/gkka5ij1zw733g4/ugene-phyml-dialog.png)
+
+Click __Build__ to run PhyML and build the tree. Depending on your computer, this may take several minutes.
