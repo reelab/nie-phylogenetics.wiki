@@ -166,4 +166,10 @@ Select _Actions ➞ Tree ➞ Build Tree_. For _Tree building method_ choose __Ph
 
 ![](https://dl.dropboxusercontent.com/s/gkka5ij1zw733g4/ugene-phyml-dialog.png)
 
-Click __Build__ to run PhyML and build the tree. Depending on your computer, this may take several minutes.
+Click __Build__ to run PhyML and build the tree. Depending on your computer, this may take several minutes. Once the tree appears, spend a few minutes exploring, learning how to use the tree viewer.
+
+### 6. (Optional) Add outgroup sequences and re-build the alignment and tree.
+
+I conducted another BLAST search with the same query sequence, but _excluding the genus Acer_, to find related sequences. The results from the genus _Dipteronia_ are here: [Dipteronia-trnLF.fasta](https://dl.dropboxusercontent.com/s/skzaortrnnmzqgj/Dipteronia-trnLF.fasta)
+
+Can you figure how how to use UGENE to add these sequences to the current alignment and re-build the tree?
