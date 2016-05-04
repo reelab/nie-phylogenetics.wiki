@@ -123,7 +123,7 @@ for seq in SeqIO.parse('seqdump.txt', format='fasta'):
     genus, species = seq.description.split('| ')[1].split()[:2]
     seq.id = '_'.join([genus, species, accession])
     seq.description = ''
-    seq.seq = seq.seq.ungap('-')
+    seq.seq = seq.seq.ungap('-') # remove gaps
     cleaned.append(seq)
 
 # save our cleaned data to a new file
@@ -140,4 +140,22 @@ __Alternatively__, use the interactive Python console, `ipython`. Open a command
 
 The `ipython` shell understands many standard UNIX commands, like `ls`, `pwd`, `cd`, and `mkdir`.
 
+__Navigate to your working directory__ (containing `seqdump.txt`). Copy the Python code above and paste it into `ipython` using the command `%paste`.
+
 ![](https://dl.dropboxusercontent.com/s/jipw2pwip8xuv7g/ipython-clean-seqs.png)
+
+This will create a new FASTA file of sequences with simplified headers, `Acer-trnLF.fasta`.
+
+### 4. Align the sequences
+
+Open `Acer-trnLF.fasta` in UGENE, again choosing __Join sequences into alignment__. Select _Actions ➞ Align ➞ Align with MUSCLE..._. Optionally, uncheck _Do not re-arrange sequences_:
+
+![](https://dl.dropboxusercontent.com/s/8ks5jeza2b20tbx/ugene-muscle-dialog.png)
+
+Click __Align__. Now if you zoom out, you should see all the sequences aligned:
+
+![](https://dl.dropboxusercontent.com/s/j24sntco1xgb5v7/ugene-aligned-seqs.png)
+
+Next __save the alignment__, choosing FASTA format, with a different file name, e.g. `Acer-trnLF.aln.fasta`.
+
+![](https://dl.dropboxusercontent.com/s/ipnkcuauj80y42u/ugene-save-alignment-as.png)
