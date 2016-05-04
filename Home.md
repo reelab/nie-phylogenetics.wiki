@@ -28,7 +28,7 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 * [__Lab 1: introduction to DNA sequences and GenBank__](Lab1)
 
 
-## 2. Tree inference: basic concepts
+## 2. Tree inference: basic concepts ([slides](https://dl.dropboxusercontent.com/s/ur9xvav47k9t3r4/lecture2.pdf))
 
 ### Lecture/discussion
 
@@ -37,7 +37,7 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 * models of sequence evolution
 * search strategies
 
-### Computer exercises
+### Computer exercises ([Lab 1](Lab1))
 
 * sequence alignment
 * maximum-likelihood tree inference
