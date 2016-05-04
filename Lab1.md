@@ -104,9 +104,9 @@ Zoom out the fullest extent. Do you notice anything strange about the data? One 
 
 ![](https://dl.dropboxusercontent.com/s/k25lk9scne25xj3/ugene-view-seqdump.png)
 
-This is because the BLAST search returned the entire chloroplast genome for that species. For the time being, we will remove this sequence from our analysis. Select the sequence and delete it (`DEL`).
+This is because the BLAST search returned the entire chloroplast genome for that species. For the time being, we will remove this sequence from our analysis. __Select the sequence and delete it__ (`DEL`).
 
-Next, save the file:
+Next, __save the file__:
 
 ![](https://dl.dropboxusercontent.com/s/ghwv442prxqva8o/ugene-save-alignment.png)
 
@@ -134,4 +134,10 @@ Open a command prompt, navigate to your working folder, and run the script:
 
 	python clean_fasta.py
 
-__Alternatively__
+__Alternatively__, use the interactive Python console, `ipython`. Open a command prompt and type
+
+	ipython
+
+The `ipython` shell understands many standard UNIX commands, like `ls`, `pwd`, `cd`, and `mkdir`.
+
+![](https://dl.dropboxusercontent.com/s/jipw2pwip8xuv7g/ipython-clean-seqs.png)
