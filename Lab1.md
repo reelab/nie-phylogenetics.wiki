@@ -72,7 +72,7 @@ Click __Download__, choose __FASTA (complete sequence)__ (the default), and clic
 
 #### Note on the FASTA sequence format
 
-[FASTA](https://en.wikipedia.org/wiki/FASTA_format) is a simple and widely used text format for genetic sequence data. Sequences are represented by a *description line*, denoted by a leading `>`, followed by the sequence itself. For example, our query sequence in FASTA format is:
+[__FASTA__](https://en.wikipedia.org/wiki/FASTA_format) is a simple and widely used text format for genetic sequence data. Sequences are represented by a *description line*, denoted by a leading `>`, followed by the sequence itself. For example, our query sequence in FASTA format is:
 
 ```
 >gi|21388127|emb|AJ413059.1| Acer triflorum chloroplast tRNA-Leu gene (partial) for transfer RNA-Leu and trnL-trnF intergenic spacer, isolate acc. 3
@@ -92,13 +92,13 @@ GTCGGGATAGCTCAGCTGGTAGAGCAGAGGACTGAAAATCCTCGTGTC
 
 ---
 
-Open the file `seqdump.txt` in Notepad++ (or other text editor) to see the BLAST results in FASTA format.
+__Open the file `seqdump.txt` in Notepad++__ (or other text editor) to see the BLAST results in FASTA format.
 
-Next, open the file with UGENE, choosing __Join sequences into alignment__. The sequences are not yet aligned, but it is useful to just look at the data at this point.
+__Next, open the file with UGENE__, choosing __Join sequences into alignment__. The sequences are not yet aligned, but it is useful to just look at the data at this point.
 
 ![](https://dl.dropboxusercontent.com/s/8k1m0508w1xevxj/ugene-load-seqdump.png)
 
-Spend a few minutes learning how to navigate the window: scrolling up and down, left and right, and most importantly, zooming in and out.
+__Spend a few minutes learning how to navigate the window__: scrolling up and down, left and right, and most importantly, zooming in and out.
 
 Zoom out the fullest extent. Do you notice anything strange about the data? One sequence, for _Acer buergerianum_, is much longer than the rest.
 
@@ -110,7 +110,7 @@ Next, save the file:
 
 ![](https://dl.dropboxusercontent.com/s/ghwv442prxqva8o/ugene-save-alignment.png)
 
-One last task for the day. The Genbank description line for our FASTA sequences is too verbose for most phylogeny reconstruction programs. We will use Python to clean up the file, keeping only the species name and accession number in the description line.
+__"Clean up" the data.__ The Genbank description line for our FASTA sequences is too verbose for most phylogeny reconstruction programs. We will use Python to clean up the file, keeping only the species name and accession number in the description line.
 
 Use your text editor to create a file in your working directory named `clean_fasta.py`. In it, copy and paste this code:
 
@@ -133,3 +133,5 @@ SeqIO.write(cleaned, 'Acer-trnLF.fasta', format='fasta')
 Open a command prompt, navigate to your working folder, and run the script:
 
 	python clean_fasta.py
+
+__Alternatively__
