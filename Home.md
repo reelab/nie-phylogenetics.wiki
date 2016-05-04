@@ -32,7 +32,7 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 
 ### Lecture/discussion
 
-* orthology
+* sequence alignment
 * optimality criteria
 * models of sequence evolution
 * search strategies
