@@ -122,6 +122,7 @@ for seq in SeqIO.parse('seqdump.txt', format='fasta'):
     accession = seq.id.split('|')[-2].split('.')[0]
     genus, species = seq.description.split('| ')[1].split()[:2]
     seq.id = '_'.join([genus, species, accession])
+	seq.id = seq.id.replace("'",'')
     seq.description = ''
     seq.seq = seq.seq.ungap('-') # remove gaps
     cleaned.append(seq)
