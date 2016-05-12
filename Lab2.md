@@ -140,8 +140,13 @@ I often prefer to use the IPython console.
 * Open a command prompt
 * Start IPython:
 
-	ipython
+	```
+	Microsoft Windows [Version 6.1.7601]
+	Copyright (c) 2009 Microsoft Corporation.  All rights reserved.
+
+	C:\Users\PC>ipython
+	```
 
 * Navigate to your `phylogeny` folder
 
-	`>>> cd phylogeny/`
+	`In [1]: cd phylogeny/`
