@@ -130,7 +130,18 @@ with open(phyfname, 'w') as f:
 # write partition info to a file
 with open(partfname, 'w') as f:
     i = 1
-    for g, nc in zip(genes, lengths):
-        f.write('DNA, {} = {}-{}\n'.format(g, i, i+nc-1))
-        i += nc
+    for h i += nc
 ```
+
+##### Run the script
+
+I often prefer to use the IPython console.
+
+* Open a command prompt
+* Start IPython:
+
+	ipython
+
+* Navigate to your `phylogeny` folder
+
+	>>> cd phylogeny/
