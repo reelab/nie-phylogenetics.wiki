@@ -9,6 +9,15 @@ extensions in Windows Explorer.
 
 ---
 
+__In this lab we will:__
+
+* produce a concatenated alignment and run a partitioned analysis
+using
+[__RAxML__](http://sco.h-its.org/exelixis/web/software/raxml/index.html)
+
+* estimate clade support using the nonparametric bootstrap.
+
+
 ## Alignment concatenation
 
 It is common in phylogenetic analysis to have sequence data from
@@ -29,9 +38,6 @@ multiple genes. There are 2 approaches you can take in this case:
    analysis__, in which the gene alignments are joined together
    (concatenated) and a separate set of DNA model parameters is
    estimated for each gene (data set partition).
-
-In this section we will produce a concatenated alignment and run a
-partitioned analysis using [__RAxML__](http://sco.h-its.org/exelixis/web/software/raxml/index.html). We will estimate clade support using the nonparametric bootstrap.
 
 ### 1. Assemble the data
 
