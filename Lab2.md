@@ -177,6 +177,25 @@ especially for very large data sets. We will use
 		C:\Users\PC\raxmlGUI1.5b1>python raxmlgui.py
 	```
 
+* You should see the main window:
 
+![](https://dl.dropboxusercontent.com/s/rq7pxiov2ccl2d2/raxmlgui-fresh.png)
+
+* Click __Load alignment__ and select the Phylip file `Acer-combined.phy`
+
+* The data set includes 1 outgroup species, _Dipteronia sinensis_. You
+  can specify this so that the inferred tree is rooted correctly.
+
+* Specify the alignment partitions.
+
+	* Select _Analysis ➞ Set/Edit partitions_.
+	* Click _Options_ and select _Import partition file_. Select the file
+	  `Acer-combined.parts`.
+
+* It will ask __Use per-partition branch lengths?__ Choose __No__.
+
+* The window should now appear like so:
+
+![](https://dl.dropboxusercontent.com/s/xjrqlz2agazpvuv/raxmlgui-main.png)
 
 
