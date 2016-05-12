@@ -21,6 +21,9 @@ multiple genes. There are 2 approaches you can take in this case:
    (concatenated) and a separate set of DNA model parameters is
    estimated for each gene (data set partition).
 
+In this section we will produce a concatenated alignment and run a
+partitioned analysis using [__RAxML__](http://sco.h-its.org/exelixis/web/software/raxml/index.html).
+
 ### 1. Assemble the data
 
 For this exercise, we will continue our analysis of the maple genus,
@@ -60,4 +63,59 @@ There are 3 logistical considerations.
    alignment that correspond to each gene -- to specify separate
    substitution models in the phylogenetic analysis.
 
-#### Python code
+#### Python code for concatenation
+
+The following script will deal with all the above considerations. It
+will read in all of our alignments and produce files needed by RAxML:
+
+1. a new concatenated alignment in Phylip format
+2. a file containing the partitions (sites corresponding to genes)
+
+The advantage of using a script here is that it is easily modified for
+re-use with new data sets, saving much work in the future.
+
+
+```python
+from Bio import AlignIO
+from collections import OrderedDict
+
+# global script variables
+genes = ('matK', 'psbAtrnH', 'psbMtrnD', 'rbcL', 'trnDT')
+alns = [ AlignIO.read('Acer-{}.aln.fasta'.format(g), 'fasta') for g in genes ]
+outfile_base = 'Acer-combined'
+phyfname = outfile_base + '.phy'
+partfname = outfile_base + '.parts'
+lengths = [ x.get_alignment_length() for x in alns ]
+empty = [ '-'*N for N in lengths ]
+
+# M is a dictionary to hold the concatenated sequences by taxon
+M = OrderedDict()
+for i, a in enumerate(alns):
+    for s in a:
+        # strip off GenBank accession number
+        taxon = '_'.join(s.id.split('_')[:-1])
+        if taxon not in M:
+            M[taxon] = empty[:]
+        M[taxon][i] = str(s.seq)
+for k,v in M.items():
+    M[k] = ''.join(v)
+
+# max taxon name length + 1
+w = max([ len(x) for x in M.keys() ])+1
+
+# write concatenated alignment in Phylip format
+ntaxa = len(M)
+nchar = sum(lengths)
+with open(phyfname, 'w') as f:
+    f.write('{} {}\n'.format(ntaxa, nchar))
+    for k, v in M.items():
+        k = k.ljust(w)
+        f.write('{} {}\n'.format(k, v))
+
+# write partition info to a file
+with open(partfname, 'w') as f:
+    i = 1
+    for g, nc in zip(genes, lengths):
+        f.write('DNA, {} = {}-{}\n'.format(g, i, i+nc-1))
+        i += nc
+```
