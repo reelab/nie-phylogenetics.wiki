@@ -27,9 +27,7 @@ For this exercise, we will continue our analysis of the maple genus,
 *Acer*. We have alignments of 5 chloroplast regions, assembled using
 the same workflow from the previous lab.
 
-* Download this zip file:
-
-	* [Acer-alignments.zip](https://dl.dropboxusercontent.com/s/rd0r7fwlvjtubit/Acer-alignments.zip)
+* Download this zip file: [Acer-alignments.zip](https://dl.dropboxusercontent.com/s/rd0r7fwlvjtubit/Acer-alignments.zip)
 
 * Extract the alignments to your working folder (here named `phylogeny`). The files are:
 
@@ -44,4 +42,22 @@ the data are in FASTA format, and each sequence description consists
 of the species name and the GenBank accession number,
 e.g. `>Acer_wilsonii_HQ427337`.
 
+We want to produce a concatenated alignment that joins the gene
+sequences for each taxon, as in the diagram below.
+
 ![](https://dl.dropboxusercontent.com/s/kvo36zclmd6h9h5/concatenated-genes.svg)
+
+There are 3 logistical considerations.
+
+1. Some sequences may be missing for some taxa, so the new alignment
+   must be filled with "missing data" symbols (for DNA this is
+   typically `-`).
+
+2. Sequence descriptions contain GenBank accession numbers, which must
+   be removed.
+
+3. We need to record the partitions -- the positions in the new
+   alignment that correspond to each gene -- to specify separate
+   substitution models in the phylogenetic analysis.
+
+
