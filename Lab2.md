@@ -162,4 +162,21 @@ in the same folder.
 
 ### 2. Run RAxML
 
+[__RAxML__](http://sco.h-its.org/exelixis/web/software/raxml/index.html)
+is one of the fastest programs for maximum-likelihood tree inference,
+especially for very large data sets.
+
+We will use [__raxmlGUI__](https://sites.google.com/site/raxmlgui/) to run it.
+
+Install __raxmlGUI__: extract the folder `raxmlGUI1.5b1` and place it
+in your user folder (e.g. `C:\Users\PC`).
+
+* Open a command prompt
+* Navigate to the raxmlGUI folder and run the program
+
+	`C:\Users\PC>cd raxmlGUI1.5b1`
+	`C:\Users\PC\raxmlGUI1.5b1>python raxmlgui.py`
+
+
+
 
