@@ -130,7 +130,9 @@ with open(phyfname, 'w') as f:
 # write partition info to a file
 with open(partfname, 'w') as f:
     i = 1
-    for h i += nc
+    for g, nc in zip(genes, lengths):
+        f.write('DNA, {} = {}-{}\n'.format(g, i, i+nc-1))
+        i += nc
 ```
 
 ##### Run the script
@@ -150,3 +152,14 @@ I often prefer to use the IPython console.
 * Navigate to your `phylogeny` folder
 
 	`In [1]: cd phylogeny/`
+
+* Copy the code block above and use the ipython `%paste` command:
+
+	`In [2]: %paste`
+
+The files `Acer-combined.phy` and `Acer-combined.parts` should now be
+in the same folder.
+
+### 2. Run RAxML
+
+
