@@ -172,8 +172,10 @@ especially for very large data sets. We will use
 * Open a command prompt
 * Navigate to the raxmlGUI folder and run the program
 
-	`C:\Users\PC>cd raxmlGUI1.5b1`
-	`C:\Users\PC\raxmlGUI1.5b1>python raxmlgui.py`
+	```
+		C:\Users\PC>cd raxmlGUI1.5b1`
+		C:\Users\PC\raxmlGUI1.5b1>python raxmlgui.py
+	```
 
 
 
