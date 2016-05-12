@@ -174,7 +174,7 @@ especially for very large data sets. We will use
 
 	```
 		C:\Users\PC>cd raxmlGUI1.5b1`
-		C:\Users\PC\raxmlGUI1.5b1>python raxmlgui.py
+		C:\Users\PC\raxmlGUI1.5b1>python raxmlGUI.py
 	```
 
 * You should see the main window:
@@ -198,4 +198,8 @@ especially for very large data sets. We will use
 
 ![](https://dl.dropboxusercontent.com/s/xjrqlz2agazpvuv/raxmlgui-main.png)
 
+* The default analysis is to infer the maximum-likelihood tree and
+  perform 100 bootstrap replicates. Depending on your computer, you
+  may wish to adjust the number of threads (lower right corner).
 
+* 
