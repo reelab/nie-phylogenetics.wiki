@@ -50,14 +50,14 @@ sequences for each taxon, as in the diagram below.
 There are 3 logistical considerations.
 
 1. Some sequences may be missing for some taxa, so the new alignment
-   must be filled with "missing data" symbols (for DNA this is
-   typically `-`).
+   must be filled with "missing data" symbols. For DNA this is
+   typically `-`.
 
 2. Sequence descriptions contain GenBank accession numbers, which must
    be removed.
 
-3. We need to record the partitions -- the positions in the new
+3. We need to record the partitions -- the site positions in the new
    alignment that correspond to each gene -- to specify separate
    substitution models in the phylogenetic analysis.
 
-
+#### Python code
