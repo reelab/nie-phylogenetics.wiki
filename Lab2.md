@@ -19,8 +19,8 @@ multiple genes. There are 2 approaches you can take in this case:
    statistically accounts for differences in the individual gene
    trees, typically using population-genetic models of stochastic
    coalescence. Species tree methods are an active area of research in
-   systematic biology, particularly in the context of genome-scale
-   data generated using next-generation sequencing technology.
+   systematic biology, particularly for genome-scale data generated
+   using next-generation sequencing technology.
 
 2. If the genes are linked (e.g., all are from the chloroplast or
    mitochondrial genome), *or* if you are willing to assume that they
@@ -31,7 +31,7 @@ multiple genes. There are 2 approaches you can take in this case:
    estimated for each gene (data set partition).
 
 In this section we will produce a concatenated alignment and run a
-partitioned analysis using [__RAxML__](http://sco.h-its.org/exelixis/web/software/raxml/index.html).
+partitioned analysis using [__RAxML__](http://sco.h-its.org/exelixis/web/software/raxml/index.html). We will estimate clade support using the nonparametric bootstrap.
 
 ### 1. Assemble the data
 
