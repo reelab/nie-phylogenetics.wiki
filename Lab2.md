@@ -68,8 +68,8 @@ There are 3 logistical considerations.
 The following script will deal with all the above considerations. It
 will read in all of our alignments and produce files needed by RAxML:
 
-1. a new concatenated alignment in Phylip format
-2. a file containing the partitions (sites corresponding to genes)
+1. a new concatenated alignment in Phylip format, `Acer-combined.phy`
+2. a file containing the partitions (sites corresponding to genes), `Acer-combined.parts`
 
 The advantage of using a script here is that it is easily modified for
 re-use with new data sets, saving much work in the future.
