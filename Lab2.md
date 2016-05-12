@@ -1,5 +1,14 @@
 # Lab 2: Partitioned analyses; bootstrapping
 
+---
+
+__NOTE:__ for these exercises it is a good idea to show all file
+extensions in Windows Explorer.
+
+![](https://dl.dropboxusercontent.com/s/xuossdrdd4teo0k/folder-options.png)
+
+---
+
 ## Alignment concatenation
 
 It is common in phylogenetic analysis to have sequence data from
