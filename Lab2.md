@@ -144,4 +144,4 @@ I often prefer to use the IPython console.
 
 * Navigate to your `phylogeny` folder
 
-	>>> cd phylogeny/
+	`>>> cd phylogeny/`
