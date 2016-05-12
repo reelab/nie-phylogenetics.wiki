@@ -42,12 +42,12 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 * sequence alignment
 * maximum-likelihood tree inference
 
-## 3. Tree inference: clade support
+## 3. Tree inference: clade support; introduction to Bayesian MCMC ([slides](https://dl.dropboxusercontent.com/s/nu3xa1q3trm7q2f/lecture3.pdf))
 
 ### Lecture/discussion
 
 * bootstrapping
-* introduction to Bayesian inference
+* introduction to Bayesian inference using Markov Chain Monte Carlo (MCMC)
 
 ### Computer exercises
 
