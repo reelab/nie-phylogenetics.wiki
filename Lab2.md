@@ -1,6 +1,6 @@
 # Lab 2: Partitioned analyses; bootstrapping
 
-## Alignment Concatenation
+## Alignment concatenation
 
 It is common in phylogenetic analysis to have sequence data from
 multiple genes. There are 2 approaches you can take in this case:
@@ -16,14 +16,32 @@ multiple genes. There are 2 approaches you can take in this case:
 2. If the genes are linked (e.g., all are from the chloroplast or
    mitochondrial genome), *or* if you are willing to assume that they
    share the same phylogenetic history, then you can do a
-   __concatenated analysis__, as follows.
+   __concatenated analysis__, sometimes called a __partitioned
+   analysis__, in which the gene alignments are joined together
+   (concatenated) and a separate set of DNA model parameters is
+   estimated for each gene (data set partition).
 
 ### 1. Assemble the data
 
 For this exercise, we will continue our analysis of the maple genus,
 *Acer*. We have alignments of 5 chloroplast regions, assembled using
-the same workflow from the previous lab. Download the zip file and
-extract the alignments to your working folder (here named
-`phylogeny`).
+the same workflow from the previous lab.
 
-* [Acer-alignments.zip](https://dl.dropboxusercontent.com/s/rd0r7fwlvjtubit/Acer-alignments.zip)
+* Download this zip file:
+
+	* [Acer-alignments.zip](https://dl.dropboxusercontent.com/s/rd0r7fwlvjtubit/Acer-alignments.zip)
+
+* Extract the alignments to your working folder (here named `phylogeny`). The files are:
+
+	* Acer-matK.aln.fasta
+	* Acer-psbAtrnH.aln.fasta
+	* Acer-psbMtrnD.aln.fasta
+	* Acer-rbcL.aln.fasta
+	* Acer-trnDT.aln.fasta
+
+Open these files in UGENE or a text editor (Notepad++) and see that
+the data are in FASTA format, and each sequence description consists
+of the species name and the GenBank accession number,
+e.g. `>Acer_wilsonii_HQ427337`.
+
+![](https://dl.dropboxusercontent.com/s/kvo36zclmd6h9h5/concatenated-genes.svg)
