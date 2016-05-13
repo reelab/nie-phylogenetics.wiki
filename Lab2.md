@@ -221,5 +221,20 @@ especially for very large data sets. We will use
 	* RAxML_info.Acer-combined.tre
 	* RAxML_bootstrap.Acer-combined.tre
 
+
 	If you don't want to wait for your computer to finish, you can
     download the results here: [raxmlgui-results.zip](https://dl.dropboxusercontent.com/s/1j7ttr1yx16wcxr/raxmlgui-results.zip)
+
+### 3. See the results
+
+To view the results of the analysis, we will use
+[__`ivy`__](https://github.com/rhr/ivy), a Python package that I wrote
+for use in my lab. Ivy can 
+
+* Open a command prompt and run `ipython`
+
+* Navigate to the folder containing the RAxML results
+
+	`In [1]: cd phylogeny/`
+
+* Import 
