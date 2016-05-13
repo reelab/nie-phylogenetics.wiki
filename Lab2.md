@@ -230,11 +230,12 @@ especially for very large data sets. We will use
 
 ### 3. See the results
 
-To view the results of the analysis, we will use
-[__Ivy__](https://github.com/rhr/ivy), a Python package that I wrote
-for use in my lab. Ivy can be used as a library of functions for
-manipulating phylogenetic data, and also interactively for tree
-visualization.
+There are many programs for viewing phylogenetic trees, and we will
+try a selection of them in this course. Today, to view the results of
+the analysis, we will use [__Ivy__](https://github.com/rhr/ivy), a
+Python package that I wrote for use in my lab. Ivy can be used as a
+library of functions for manipulating phylogenetic data, and also
+interactively for tree visualization.
 
 * Open a command prompt and run `ipython`
 
