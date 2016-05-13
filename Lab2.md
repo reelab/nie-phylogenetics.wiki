@@ -209,3 +209,13 @@ especially for very large data sets. We will use
 * Click __Run RAxML__. A new console will open:
 
 ![](https://dl.dropboxusercontent.com/s/oqtfwuawfwrru9k/raxmlgui-running.png)
+
+* The analysis will proceed to infer 100 bootstrap replicate trees,
+  and then find the maximum-likelihood tree. It will create several
+  output files:
+
+	* RAxML_bestTree.Acer-combined.tre
+	* RAxML_bipartitions.Acer-combined.tre
+	* RAxML_bipartitionsBranchLabels.Acer-combined.tre
+	* RAxML_info.Acer-combined.tre
+	* RAxML_bootstrap.Acer-combined.tre
