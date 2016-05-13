@@ -277,9 +277,9 @@ visualization.
 ![](https://dl.dropboxusercontent.com/s/vnbuqg7klppuv6v/ivy-treefig-1.png)
 
 * This window is interactive. To see some documentation on controls,
-  read the internal documentation:
+  read the internal documentation -- use ipython's `?` command:
 
-	```python
+	```
 	In [6]: f?
 	```
 
@@ -322,3 +322,31 @@ visualization.
 	```python
 	In [9]: f.highlight('triflorum')
 	```
+
+	This finds all nodes with labels containing `triflorum` and draws
+    their branches in red. In this case, the branch for _Acer
+    triflorum_ is very short, so it's hard to see. Let's highlight the
+    branches connecting it with our outgroups, _Dipteronia_:
+
+	```python
+	In [10]: f.highlight(['triflorum','Dipteronia'])
+	```
+
+	The position of _Acer triflorum_ should not be clearer: it is in a
+    clade with _Acer maximiwiczianum_, _Acer mandshuricum_, and _Acer
+    griseum_.
+
+![](https://dl.dropboxusercontent.com/s/z5bxeing8khr75t/ivy-treefig-3.png)
+
+
+---
+##### The Newick format: branch lengths and branch labels
+
+The file `RAxML_bipartitions.Acer-combined.tre` contains the
+maximum-likelihood tree in Newick format, with branch lengths and
+bootstrap values. The figure below shows how this information is
+stored in a Newick string.
+
+![](https://dl.dropboxusercontent.com/s/tvl8dgbapqezvzc/newick-branch-labels-lengths.svg)
+
+---
