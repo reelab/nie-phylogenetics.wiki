@@ -215,8 +215,9 @@ especially for very large data sets. We will use
   and then find the maximum-likelihood tree. It will create several
   output files:
 
-	* RAxML_bestTree.Acer-combined.tre
-	* RAxML_bipartitions.Acer-combined.tre
+	* RAxML_bestTree.Acer-combined.tre: *maximum-likelihood (ML) tree
+      in Newick format*
+	* RAxML_bipartitions.Acer-combined.tre:
 	* RAxML_bipartitionsBranchLabels.Acer-combined.tre
 	* RAxML_info.Acer-combined.tre
 	* RAxML_bootstrap.Acer-combined.tre
@@ -229,7 +230,9 @@ especially for very large data sets. We will use
 
 To view the results of the analysis, we will use
 [__Ivy__](https://github.com/rhr/ivy), a Python package that I wrote
-for use in my lab. Ivy can 
+for use in my lab. Ivy can be used as a library of functions for
+manipulating phylogenetic data, and also interactively for tree
+visualization.
 
 * Open a command prompt and run `ipython`
 
@@ -237,4 +240,8 @@ for use in my lab. Ivy can
 
 	`In [1]: cd phylogeny/`
 
-* Import 
+* Import the interactive functions of Ivy:
+
+	`In [2]: from ivy.interactive import *`
+
+* 
