@@ -246,4 +246,34 @@ visualization.
 
 	`In [2]: from ivy.interactive import *`
 
-* 
+* Read the tree file `RAxML_bipartitions.Acer-combined.tre`, assigning
+  the string to a variable name (e.g., `s`)
+
+	`In [3]: s = open('RAxML_bipartitions.Acer-combined.tre').read()`
+
+* You can see that `s` is a string in Newick format:
+
+	`In [4]: print s`
+
+* Create an interactive tree figure, assigning it to a variable,
+  e.g. `f`:
+
+	`In [5]: f = treefig(s)`
+
+* This will open a new window showing the tree. On the left is an
+  overview of the entire tree; on the right is a detail view that can
+  be zoomed, panned, etc.
+
+![](https://dl.dropboxusercontent.com/s/vnbuqg7klppuv6v/ivy-treefig-1.png)
+
+* This window is interactive. To see some documentation on controls,
+  read the internal documentation:
+
+	`In [6]: f?`
+
+* Briefly:
+
+	* scrolling with the mouse will zoom in/out (hold `CTRL` and
+      `SHIFT` to constrain zoom to vertical/horizontal axis)
+	* pressing the `t` key will zoom out to the full extent
+
