@@ -349,4 +349,8 @@ stored in a Newick string.
 
 ![](https://dl.dropboxusercontent.com/s/tvl8dgbapqezvzc/newick-branch-labels-lengths.svg)
 
+Above, "Joe" is used to illustrate that internal node labels are
+arbitrary text, unlike branch lengths, which must be numeric. RAxML
+writes the bootstrap values of clades as internal node labels.
+
 ---
