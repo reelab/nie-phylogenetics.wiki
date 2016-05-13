@@ -206,7 +206,8 @@ especially for very large data sets. We will use
 * The default analysis is to infer the maximum-likelihood tree and
   perform 100 bootstrap replicates.
 
-* Click __Run RAxML__. A new console will open:
+* Click __Run RAxML__. A new console will open showing the running
+  process:
 
 ![](https://dl.dropboxusercontent.com/s/oqtfwuawfwrru9k/raxmlgui-running.png)
 
@@ -219,3 +220,6 @@ especially for very large data sets. We will use
 	* RAxML_bipartitionsBranchLabels.Acer-combined.tre
 	* RAxML_info.Acer-combined.tre
 	* RAxML_bootstrap.Acer-combined.tre
+
+	If you don't want to wait for your computer to finish, you can
+    download the results here: [raxmlgui-results.zip](https://dl.dropboxusercontent.com/s/1j7ttr1yx16wcxr/raxmlgui-results.zip)
