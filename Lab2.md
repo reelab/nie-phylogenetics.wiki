@@ -228,7 +228,7 @@ especially for very large data sets. We will use
 ### 3. See the results
 
 To view the results of the analysis, we will use
-[__`ivy`__](https://github.com/rhr/ivy), a Python package that I wrote
+[__Ivy__](https://github.com/rhr/ivy), a Python package that I wrote
 for use in my lab. Ivy can 
 
 * Open a command prompt and run `ipython`
