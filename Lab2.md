@@ -216,11 +216,14 @@ especially for very large data sets. We will use
   output files:
 
 	* RAxML_bestTree.Acer-combined.tre: *maximum-likelihood (ML) tree
-      in Newick format*
-	* RAxML_bipartitions.Acer-combined.tre:
-	* RAxML_bipartitionsBranchLabels.Acer-combined.tre
-	* RAxML_info.Acer-combined.tre
-	* RAxML_bootstrap.Acer-combined.tre
+      in Newick format, with branch lengths*
+	* RAxML_bipartitions.Acer-combined.tre: *ML tree with branch
+      lengths, and bootstrap values as branch labels*
+	* RAxML_bipartitionsBranchLabels.Acer-combined.tre: *ML tree with
+      branch lengths, and bootstrap values as embedded comments*
+	* RAxML_info.Acer-combined.tre: *information about the analysis*
+	* RAxML_bootstrap.Acer-combined.tre: *all the trees inferred in
+      the bootstrap replicates*
 
 
 	If you don't want to wait for your computer to finish, you can
