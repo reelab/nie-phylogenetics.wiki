@@ -240,25 +240,35 @@ visualization.
 
 * Navigate to the folder containing the RAxML results
 
-	`In [1]: cd phylogeny/`
+	```python
+	In [1]: cd phylogeny/
+	```
 
 * Import the interactive functions of Ivy:
 
-	`In [2]: from ivy.interactive import *`
+	```python
+	In [2]: from ivy.interactive import *
+	```
 
 * Read the tree file `RAxML_bipartitions.Acer-combined.tre`, assigning
   the string to a variable name (e.g., `s`)
 
-	`In [3]: s = open('RAxML_bipartitions.Acer-combined.tre').read()`
+	```python
+	In [3]: s = open('RAxML_bipartitions.Acer-combined.tre').read()
+	```
 
 * You can see that `s` is a string in Newick format:
 
-	`In [4]: print s`
+	```python
+	In [4]: print s
+	```
 
 * Create an interactive tree figure, assigning it to a variable,
   e.g. `f`:
 
-	`In [5]: f = treefig(s)`
+	```python
+	In [5]: f = treefig(s)
+	```
 
 * This will open a new window showing the tree. On the left is an
   overview of the entire tree; on the right is a detail view that can
@@ -269,7 +279,9 @@ visualization.
 * This window is interactive. To see some documentation on controls,
   read the internal documentation:
 
-	`In [6]: f?`
+	```python
+	In [6]: f?
+	```
 
 * Briefly:
 
@@ -280,7 +292,9 @@ visualization.
 * By default, internal node labels (in this case, bootstrap values)
   are shown. To hide them, return to the console:
 
-	`In [7]: f.toggle_branchlabels()`
+	```
+	In [7]: f.toggle_branchlabels()
+	```
 
 	Note that the figure window updates immediately. __Ivy__ is unique
     among phylogeny viewers in allowing simultaneous interactive
@@ -295,7 +309,9 @@ visualization.
 * Improve the layout of the visualization by rotating nodes to order
   branches by size:
 
-	`In [8]: f.ladderize()`
+	```
+	In [8]: f.ladderize()
+	```
 
 * The figure should now look like this:
 
@@ -303,6 +319,6 @@ visualization.
 
 * Where is _Acer triflorum_? We can locate it from the console:
 
-	```ipython
+	```python
 	In [9]: f.highlight('triflorum')
 	```
