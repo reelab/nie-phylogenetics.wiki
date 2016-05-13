@@ -225,8 +225,8 @@ especially for very large data sets. We will use
 	* RAxML_bootstrap.Acer-combined.tre: *all the trees inferred in
       the bootstrap replicates*
 
-	>If you don't want to wait for your computer to finish, you can
-    >download the results here: [raxmlgui-results.zip](https://dl.dropboxusercontent.com/s/1j7ttr1yx16wcxr/raxmlgui-results.zip)
+>If you don't want to wait for your computer to finish, you can
+>download the results here: [raxmlgui-results.zip](https://dl.dropboxusercontent.com/s/1j7ttr1yx16wcxr/raxmlgui-results.zip)
 
 ### 3. See the results
 
