@@ -277,3 +277,32 @@ visualization.
       `SHIFT` to constrain zoom to vertical/horizontal axis)
 	* pressing the `t` key will zoom out to the full extent
 
+* By default, internal node labels (in this case, bootstrap values)
+  are shown. To turn these off, return to the console:
+
+	`In [7]: f.toggle_branchlabels()`
+
+	Note that the figure window updates immediately. __Ivy__ is unique
+    among phylogeny viewers in allowing simultaneous interactive
+    control of the visualization from the console and the graphical
+    interface.
+
+* Notice that some branches are drawn with darker/thicker lines. These
+  indicate branches with bootstrap values greater than 70%, often
+  considered a threshold for 'strong' support. As you can see, many
+  branches are not strongly supported.
+
+* Improve the layout of the visualization by rotating nodes to order
+  branches by size:
+
+	`In [8]: f.ladderize()`
+
+* The figure should now look like this:
+
+![](https://dl.dropboxusercontent.com/s/t5hxy84m0sulsk6/ivy-treefig-2.png)
+
+* Where is _Acer triflorum_? We can locate it from the console:
+
+	```python
+	In [9]: f.highlight('triflorum')
+	```
