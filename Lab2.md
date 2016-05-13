@@ -183,8 +183,11 @@ especially for very large data sets. We will use
 
 * Click __Load alignment__ and select the Phylip file `Acer-combined.phy`
 
-* The data set includes 1 outgroup species, _Dipteronia sinensis_. You
-  can specify this so that the inferred tree is rooted correctly.
+* The data set includes 2 outgroup species, _Dipteronia sinensis_ and
+  _Dipteronia dyeriana_. Specify one (it doesn't matter which) to root
+  the inferred tree.
+
+	__Question:__ why is only one outgroup needed?
 
 * Specify the alignment partitions.
 
@@ -192,14 +195,17 @@ especially for very large data sets. We will use
 	* Click _Options_ and select _Import partition file_. Select the file
 	  `Acer-combined.parts`.
 
-* It will ask __Use per-partition branch lengths?__ Choose __No__.
+* It will ask __Use per-partition branch lengths?__ Choose __No__ --
+  the inferred tree will have branch lengths in units of expected
+  substitutions per site, averaged across all genes.
 
 * The window should now appear like so:
 
 ![](https://dl.dropboxusercontent.com/s/xjrqlz2agazpvuv/raxmlgui-main.png)
 
 * The default analysis is to infer the maximum-likelihood tree and
-  perform 100 bootstrap replicates. Depending on your computer, you
-  may wish to adjust the number of threads (lower right corner).
+  perform 100 bootstrap replicates.
 
-* 
+* Click __Run RAxML__. A new console will open:
+
+![](https://dl.dropboxusercontent.com/s/oqtfwuawfwrru9k/raxmlgui-running.png)
