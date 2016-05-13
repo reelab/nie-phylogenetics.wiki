@@ -49,7 +49,7 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 * bootstrapping
 * introduction to Bayesian inference using Markov Chain Monte Carlo (MCMC)
 
-### Computer exercises
+### Computer exercises ([Lab 2](Lab2))
 
 * maximum-likelihood inference of partitioned (multi-gene) data
 * bootstrapping
