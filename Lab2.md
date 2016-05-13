@@ -278,7 +278,7 @@ visualization.
 	* pressing the `t` key will zoom out to the full extent
 
 * By default, internal node labels (in this case, bootstrap values)
-  are shown. To turn these off, return to the console:
+  are shown. To hide them, return to the console:
 
 	`In [7]: f.toggle_branchlabels()`
 
@@ -303,6 +303,6 @@ visualization.
 
 * Where is _Acer triflorum_? We can locate it from the console:
 
-	```python
+	```ipython
 	In [9]: f.highlight('triflorum')
 	```
