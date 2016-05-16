@@ -215,14 +215,14 @@ especially for very large data sets. We will use
   and then find the maximum-likelihood tree. It will create several
   output files:
 
-	* RAxML_bestTree.Acer-combined.tre: *maximum-likelihood (ML) tree
+	* `RAxML_bestTree.Acer-combined.tre`: *maximum-likelihood (ML) tree
       in Newick format, with branch lengths*
-	* RAxML_bipartitions.Acer-combined.tre: *ML tree with branch
+	* `RAxML_bipartitions.Acer-combined.tre`: *ML tree with branch
       lengths, and bootstrap values as branch labels*
-	* RAxML_bipartitionsBranchLabels.Acer-combined.tre: *ML tree with
+	* `RAxML_bipartitionsBranchLabels.Acer-combined.tre`: *ML tree with
       branch lengths, and bootstrap values as embedded comments*
-	* RAxML_info.Acer-combined.tre: *information about the analysis*
-	* RAxML_bootstrap.Acer-combined.tre: *all the trees inferred in
+	* `RAxML_info.Acer-combined.tre`: *information about the analysis*
+	* `RAxML_bootstrap.Acer-combined.tre`: *all the trees inferred in
       the bootstrap replicates*
 
 >If you don't want to wait for your computer to finish, you can
@@ -333,7 +333,7 @@ interactively for tree visualization.
 	In [10]: f.highlight(['triflorum','Dipteronia'])
 	```
 
-	The position of _Acer triflorum_ should not be clearer: it is in a
+	The position of _Acer triflorum_ should now be clearer: it is in a
     clade with _Acer maximiwiczianum_, _Acer mandshuricum_, and _Acer
     griseum_.
 
