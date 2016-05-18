@@ -20,7 +20,7 @@ Foundation.
 [__Tracer__](http://tree.bio.ed.ac.uk/software/tracer) is a Java
 program for analyzing the results of Bayesian phylogenetic analyses.
 
-	* Download Tracer: [Tracer v1.6.zip](http://tree.bio.ed.ac.uk/download.html?name=tracer&id=88&num=2)
+* Download Tracer: [Tracer v1.6.zip](http://tree.bio.ed.ac.uk/download.html?name=tracer&id=88&num=2)
 
 ### 1. Prepare the data for MrBayes: the NEXUS file format
 
