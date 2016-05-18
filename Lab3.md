@@ -34,13 +34,11 @@ taxon-by-character matrix (alignment). An example is depicted below:
 We also specified the *partitions* of our concatenated alignment in a
 separate file, `Acer-combined.parts`:
 
-	```
 	DNA, matK = 1-784
 	DNA, psbAtrnH = 785-1678
 	DNA, psbMtrnD = 1679-2365
 	DNA, rbcL = 2366-3835
 	DNA, trnDT = 3836-5358
-	```
 
 All other directives for the RAxML analysis---the substitution model,
 number of bootstrap replicates, and so on---were specified using
@@ -64,13 +62,11 @@ The first line of a Nexus file must contain this declaration:
 (Declarations are not case-sensitive.) Next, the file should contain
 one or more *blocks*, which are declared with `BEGIN` and `END`:
 
-	```
     BEGIN BLOCKNAME;
 
 	[content here ...]
 
 	END;
-	```
 
 where the value of `BLOCKNAME` indicates the kind of content in the
 block: e.g., data or program-specific commands.
