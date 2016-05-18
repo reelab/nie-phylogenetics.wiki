@@ -54,4 +54,23 @@ For example, here is the command from last time:
 
 Today we will analyze the same data using MCMC in MrBayes. A different
 file format is required: the Nexus format. This format was designed to
-express much more information beyond
+contain not only the data for phylogenetic analysis, but also
+directives and configuration commands. So it is somewhat more complex.
+
+The first line of a Nexus file must contain this declaration:
+
+    #NEXUS
+
+(Declarations are not case-sensitive.) Next, the file should contain
+one or more *blocks*, which are declared with `BEGIN` and `END`:
+
+	```
+    BEGIN BLOCKNAME;
+
+	[content here ...]
+
+	END;
+	```
+
+where the value of `BLOCKNAME` indicates the kind of content in the
+block: e.g., data or program-specific commands.
