@@ -24,10 +24,34 @@ program for analyzing the results of Bayesian phylogenetic analyses.
 
 ## 1. Prepare the data for MrBayes
 
-#### *A brief review*
-
-Last time, we used RAxML, which requires data in Phylip format. This
-is a simple text format, depicted below:
+*A brief review.*---Last time, we used RAxML, which requires data in
+Phylip format. This is a simple text format: the first line contains
+the number of taxa and characters, and the following lines contain the
+taxon-by-character matrix (alignment). An example is depicted below:
 
 ![](https://dl.dropboxusercontent.com/s/ozh15jab3ehgnzy/phylip-format.svg)
 
+We also specified the *partitions* of our concatenated alignment in a
+separate file, `Acer-combined.parts`:
+
+	```
+	DNA, matK = 1-784
+	DNA, psbAtrnH = 785-1678
+	DNA, psbMtrnD = 1679-2365
+	DNA, rbcL = 2366-3835
+	DNA, trnDT = 3836-5358
+	```
+
+All other directives for the RAxML analysis---the substitution model,
+number of bootstrap replicates, and so on---were specified using
+raxmlGUI, which in turn generates and runs the console command.
+
+For example, here is the command from last time:
+
+	raxmlHPC-PTHREADS-SSE3_8121.exe -T 2 -f a -x 791 -m GTRGAMMA -p 579 -N 100 -o Dipteronia_sinensis -s C:\Users\PC\Dropbox\NIE-phylogenetics\Acer-combined.phy -n Acer-combined.tre -q C:\Users\PC\raxmlGUI1.5b1\raxmlgui\part.txt -O -w C:\Users\PC\Dropbox\NIE-phylogenetics\
+
+#### The Nexus format
+
+Today we will analyze the same data using MCMC in MrBayes. A different
+file format is required: the Nexus format. This format was designed to
+express much more information beyond
