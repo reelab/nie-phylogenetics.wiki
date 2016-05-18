@@ -60,7 +60,8 @@ The first line of a Nexus file must contain this declaration:
     #NEXUS
 
 (Declarations are not case-sensitive.) Next, the file should contain
-one or more *blocks*, which are declared with `BEGIN` and `END`:
+one or more *blocks*, which are declared with `BEGIN` and `END` (or
+`ENDBLOCK`):
 
     BEGIN BLOCKNAME;
 
