@@ -22,7 +22,9 @@ program for analyzing the results of Bayesian phylogenetic analyses.
 
 * Download Tracer: [Tracer v1.6.zip](http://tree.bio.ed.ac.uk/download.html?name=tracer&id=88&num=2)
 
-### 1. Prepare the data for MrBayes: the NEXUS file format
+## 1. Prepare the data for MrBayes: the NEXUS file format
+
+### *A brief review*
 
 Last time, we used RAxML, which requires data in Phylip format. This
 is a simple text format, depicted below:
