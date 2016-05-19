@@ -92,7 +92,108 @@ I have prepared a complete Nexus file for the analysis, available here:
 
 Let's go through each part of the file, to understand its construction.
 
-The first line is the obligatory declaration:
+The first line is the obligatory declaration, followed by a
+comment. Comments are meant to be read by humans, but ignored by
+programs reading the file.
 
     #NEXUS
 	[This is a comment - in Nexus files, comments are enclosed by square brackets.]
+
+
+#### The DATA block
+
+Next we begin the data block. Note that Nexus statements must end with
+a semicolon, `;`.
+
+	[The data block, containing the concatenated alignment from last time]
+	BEGIN DATA;
+
+Next are descriptors of the data matrix: the number of taxa (rows) and
+characters (columns), the data type, etc.
+
+    dimensions ntax=104 nchar=5358;
+	format datatype=DNA gap=- missing=?;
+
+Next, the matrix itself (note final semicolon):
+
+    matrix
+	Acer_wilsonii            ATGCCTCCTCTTTACATTTATTGCGATTCTTTCTTCATGAGTATTTTAACT...
+	Acer_campbellii          -------------------------------TCTTCATGAGTATTTTAATT...
+	Acer_pseudosieboldianum  ATGCCTCCTCTTTACATTTATTGCGATTCTTTCTTCATGAGTATTTTAACT...
+	Acer_tenuifolium         --GCCTCCTCTTTACATTTATTGCGATTCTTTCTTCATGAGTATTTTAACT...
+	Acer_japonicum           --GCCTCCTCTTTACATTTATTGCGATTCTTTCTTCATGAGTATTTTAACT...
+	Acer_tutcheri            --------------------TTGCGATTCTTTCTTCATGAGTATTTTAACT...
+	Acer_fabri               ATGCCTCCTCTTTACATTTATTGCGATTCTTTCTTCATGAGTATTTTAACT...
+	...                      ...
+	Acer_catalpifolium       ---------------------------------------------------...
+	;
+
+Next we close the block:
+
+	END;
+
+#### The MRBAYES block
+
+Open the block:
+
+	BEGIN MRBAYES;
+
+Here, we put all the commands that configure the analysis. First,
+define a character set (`charset`) for each gene. (This is very similar
+to the partitions file we created for RAxML.)
+
+	charset matK = 1-784;
+	charset psbAtrnH = 785-1678;
+	charset psbMtrnD = 1679-2365;
+	charset rbcL = 2366-3835;
+	charset trnDT = 3836-5358;
+
+Next, we define a partition set, called `by_gene`, and instruct the
+analysis to use it.
+
+	partition by_gene = 5: matK, psbAtrnH, psbMtrnD, rbcL, trnDT;
+	set partition = by_gene;
+
+Next, we specify the model of evolution for the partitions. As done
+previously, we will use the GTR model (6 rate parameters) with
+gamma-distributed rate variation across sites. The `lset` command sets
+parameters relating to the likelihood of the data.
+
+	lset applyto=(1,2,3,4,5) nst=6 rates=gamma;
+
+The unlink command gives each partition its own set of
+parameters. Here we unlink the parameters for nucleotide base
+frequencies (`statefreq`), substitution rate (`revmat`), and the shape
+of the gamma distribution for rate variation across sites (`shape`).
+
+	unlink statefreq=(all) revmat=(all) shape=(all);
+
+The `prset` command is for setting prior probability distributions for
+model parameters. We will leave most of these at their default values
+(which you can see using the `Showmodel` command). Here, we specify
+that the average rate of evolution can vary across partitions (by
+default, values are drawn from a Dirichlet(1,...1) distribution).
+
+	prset applyto=(all) ratepr=variable;
+
+Specify the outgroup:
+
+	outgroup Dipteronia_sinensis;
+
+Finally, we specify the MCMC run conditions using the `mcmcp`
+command. There are many options available; the default values can be
+viewed with the command `help mcmc`. Here we focus on the number of
+generations (length of the run; `ngen`); the number of parallel chains
+(`nchains`)---the first is the "cold" chain and the rest are
+incrementally "heated"; how often to sample the chain to estimate the
+posterior distribution (`samplefreq`); how often to print progress to
+the screen (`printfreq`); and the common base name for the output
+files (`filename`).
+
+	mcmcp ngen=1000000 nruns=2 nchains=4 samplefreq=1000 printfreq=1000;
+	mcmcp filename=mrbayes.Acer-combined;
+
+__Finally__, the command to run the analysis:
+
+	mcmc
+
