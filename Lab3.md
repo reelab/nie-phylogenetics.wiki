@@ -193,7 +193,34 @@ files (`filename`).
 	mcmcp ngen=1000000 nruns=2 nchains=4 samplefreq=1000 printfreq=1000;
 	mcmcp filename=mrbayes.Acer-combined;
 
+__Note:__ by default, MrBayes runs 2 independent analyses in parallel
+(`nruns=2`), and monitors them for convergence. This is helpful to
+check that the MCMC is sampling the true posterior, and is not stuck
+in a local region of tree/parameter space.
+
 __Finally__, the command to run the analysis:
 
 	mcmc
+
+## 2. Test the Nexus file
+
+Now let's test the file to make sure it runs as expected. UGENE
+includes a copy of MrBayes compiled for Windows, located here:
+
+	C:\Program Files\Unipro UGENE\tools\mrbayes-3.2.3\mb.exe
+
+Open a command prompt and navigate to your working directory
+(e.g. `phylogeny`) where you have downloaded the [__Acer-combined.nex__](https://dl.dropboxusercontent.com/s/wcvfjgz2bqdrs7t/Acer-combined.nex) file.
+
+Start MrBayes in interactive mode:
+
+	C:\Program Files\Unipro UGENE\tools\mrbayes-3.2.3\mb.exe -i
+
+Execute (run) the file:
+
+	execute Acer-combined.nex
+
+The analysis should start:
+
+![](https://dl.dropboxusercontent.com/s/61bxbxtovwpg6r5/mrbayes-running.png)
 
