@@ -239,9 +239,10 @@ to CIPRES.
 1. Go to the CIPRES login page: https://www.phylo.org/portal2
 
 	* [Register](https://www.phylo.org/portal2/register.action) for an
-      account, and log in;
+      account, and log in. You should do this if you intend to do
+      "real" analyses.
 
-	* or just click
+	* Alternatively, for this demonstration, you can just click
       [Proceed without Registering](https://www.phylo.org/portal2/guestLogin.action). (I
       will assume you chose this option.)
 
