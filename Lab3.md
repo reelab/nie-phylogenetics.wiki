@@ -198,9 +198,17 @@ __Note:__ by default, MrBayes runs 2 independent analyses in parallel
 check that the MCMC is sampling the true posterior, and is not stuck
 in a local region of tree/parameter space.
 
-__Finally__, the command to run the analysis:
+Now that all options have been set, the `mcmc` command runs the
+analysis:
 
 	mcmc
+
+Finally, after the analysis has completed, to summarize the posterior
+distribution of trees, use the `sumt` command:
+
+	sumt filename=mrbayes.Acer-combined nruns=2 relburnin=yes burninfrac=0.25;
+
+
 
 ## 2. Test the Nexus file
 
@@ -276,3 +284,15 @@ to CIPRES.
 	It should appear as follows:
 
 ![](https://dl.dropboxusercontent.com/s/91bzw17xljvrvyp/cipres-mrbayes-task-1.svg)
+
+12. Click __Save and Run Task__. You should now see the task
+	listed. Click __View Status__ to monitor the task as it runs.
+
+13. When the run is finished (__Status__ `COMPLETED`) click the Output
+    __View(2)__. From the __View Task Output__ page, choose __Select
+    all__ files and __Download Selected__.
+
+
+
+## 4. Check the results using Tracer
+
