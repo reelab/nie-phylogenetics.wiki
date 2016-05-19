@@ -242,6 +242,18 @@ to CIPRES.
       account, and log in;
 
 	* or just click
-      [Proceed without Registering](https://www.phylo.org/portal2/guestLogin.action)
+      [Proceed without Registering](https://www.phylo.org/portal2/guestLogin.action). (I
+      will assume you chose this option.)
 
-2. 
+2. On the left side of the page, click __Guest Folder__.
+
+3. Click __Data__, and then __Upload/Enter Data__.
+
+4. Click the __Choose Files__ button and select the file `Acer-combined.nex`.
+
+5. Click __Save__.
+
+6. Next, create a *task* for the MrBayes run. On the left side of the
+   page, click __Tasks__ and then __Create New Task__.
+
+7. In the __Description__ field, enter a name of the task, e.g. `mrbayes-acer`.
