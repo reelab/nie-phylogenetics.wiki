@@ -224,3 +224,22 @@ The analysis should start:
 
 ![](https://dl.dropboxusercontent.com/s/61bxbxtovwpg6r5/mrbayes-running.png)
 
+The analysis is likely to take a long time on a typical laptop
+computer. Type `CTRL-D` to terminate the analysis.
+
+## 3. Run the analysis on CIPRES
+
+If you do not have access to a high-performance workstation or server,
+it is still possible to do computationally intensive phylogenetic
+analyses using [CIPRES](https://www.phylo.org), an online resource
+funded by the US National Science Foundation. In this section we will
+go through the process of submitting our `Acer-combined.nex` analysis
+to CIPRES.
+
+1. Go to the CIPRES login page: https://www.phylo.org/portal2
+
+	* [Register](https://www.phylo.org/portal2/register.action) for an
+      account, or just click
+      [Proceed without Registering]((https://www.phylo.org/portal2/guestLogin.action)
+
+2. 
