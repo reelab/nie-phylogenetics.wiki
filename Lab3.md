@@ -60,14 +60,30 @@ The first line of a Nexus file must contain this declaration:
     #NEXUS
 
 (Declarations are not case-sensitive.) Next, the file should contain
-one or more *blocks*, which are declared with `BEGIN` and `END` (or
-`ENDBLOCK`):
+one or more *blocks*, which are declared with `BEGIN` and `END`:
 
     BEGIN BLOCKNAME;
 
-	[content here ...]
+	[content here ...];
 
 	END;
 
 where the value of `BLOCKNAME` indicates the kind of content in the
 block: e.g., data or program-specific commands.
+
+### Converting from Phylip to Nexus
+
+To run our analysis in MrBayes, we need a Nexus file with 2 blocks:
+`DATA` (for the concatenated alignment) and `MRBAYES` (for partitions,
+MCMC configuration, etc.).
+
+__Note:__ MrBayes is highly configurable: basically, every aspect of
+the analysis can be specified. So, there are many possible commands,
+all of which are documented in the
+[manual](http://mrbayes.sourceforge.net/manual.php). Here, we will
+focus on a small set of commands that are most relevant to our
+analysis.
+
+I have prepared a complete Nexus file for the analysis, available here:
+
+* [__Acer-combined.nex__](https://dl.dropboxusercontent.com/s/wcvfjgz2bqdrs7t/Acer-combined.nex)
