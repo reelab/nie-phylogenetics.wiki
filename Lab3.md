@@ -239,7 +239,9 @@ to CIPRES.
 1. Go to the CIPRES login page: https://www.phylo.org/portal2
 
 	* [Register](https://www.phylo.org/portal2/register.action) for an
-      account, or just click
+      account, and log in;
+
+	* or just click
       [Proceed without Registering](https://www.phylo.org/portal2/guestLogin.action)
 
 2. 
