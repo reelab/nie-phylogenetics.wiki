@@ -258,3 +258,19 @@ to CIPRES.
    page, click __Tasks__ and then __Create New Task__.
 
 7. In the __Description__ field, enter a name of the task, e.g. `mrbayes-acer`.
+
+8. Click __Select Input Data__ and select the `Acer-combined.nex`
+   file. Click __Select Data__ to save.
+
+9. Click __Select Tool__ and choose __MrBayes on XSEDE__.
+
+10. Click the button __148 Parameters Set__ (or the __Set Parameters__
+    tab).
+
+11. We have already specified the analysis parameters in the Nexus
+    file, so we only need to change 2 settings here:
+
+	* check *My Data Contains a MrBayes Data Block*
+	* set *Maximum Hours to Run* to `3`
+
+![](https://dl.dropboxusercontent.com/s/8q3j5gpp9hutq5r/cipres-mrbayes-task-1.png)
