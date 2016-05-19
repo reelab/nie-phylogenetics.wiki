@@ -273,4 +273,6 @@ to CIPRES.
 	* check *My Data Contains a MrBayes Data Block*
 	* set *Maximum Hours to Run* to `3`
 
-![](https://dl.dropboxusercontent.com/s/8q3j5gpp9hutq5r/cipres-mrbayes-task-1.png)
+	It should appear as follows:
+
+![](https://dl.dropboxusercontent.com/s/91bzw17xljvrvyp/cipres-mrbayes-task-1.svg)
