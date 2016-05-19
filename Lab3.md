@@ -51,9 +51,11 @@ For example, here is the command from last time:
 #### The Nexus format
 
 Today we will analyze the same data using MCMC in MrBayes. A different
-file format is required: the Nexus format. This format was designed to
-contain not only the data for phylogenetic analysis, but also
-directives and configuration commands. So it is somewhat more complex.
+file format is required: the
+[__Nexus__](https://en.wikipedia.org/wiki/Nexus_file) format. This
+format was designed to contain not only the data for phylogenetic
+analysis, but also directives and configuration commands. So it is
+somewhat more complex.
 
 The first line of a Nexus file must contain this declaration:
 
