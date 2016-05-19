@@ -89,3 +89,10 @@ analysis.
 I have prepared a complete Nexus file for the analysis, available here:
 
 * [__Acer-combined.nex__](https://dl.dropboxusercontent.com/s/wcvfjgz2bqdrs7t/Acer-combined.nex)
+
+Let's go through each part of the file, to understand its construction.
+
+The first line is the obligatory declaration:
+
+    #NEXUS
+	[This is a comment - in Nexus files, comments are enclosed by square brackets.]
