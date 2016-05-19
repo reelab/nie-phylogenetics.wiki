@@ -161,7 +161,7 @@ parameters relating to the likelihood of the data.
 
 	lset applyto=(1,2,3,4,5) nst=6 rates=gamma;
 
-The unlink command gives each partition its own set of
+The `unlink` command gives each partition its own set of
 parameters. Here we unlink the parameters for nucleotide base
 frequencies (`statefreq`), substitution rate (`revmat`), and the shape
 of the gamma distribution for rate variation across sites (`shape`).
