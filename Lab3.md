@@ -225,7 +225,7 @@ The analysis should start:
 ![](https://dl.dropboxusercontent.com/s/61bxbxtovwpg6r5/mrbayes-running.png)
 
 The analysis is likely to take a long time on a typical laptop
-computer. Type `CTRL-D` to terminate the analysis.
+computer, so type `CTRL-D` to terminate it.
 
 ## 3. Run the analysis on CIPRES
 
