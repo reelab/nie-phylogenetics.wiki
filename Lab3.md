@@ -290,7 +290,7 @@ to CIPRES.
 
 13. When the run is finished (__Status__ `COMPLETED`) click the Output
     __View(2)__. From the __View Task Output__ page, choose __Select
-    all__ files and __Download Selected__.
+    all__ files and click __Download Selected__.
 
 
 
