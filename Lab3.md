@@ -231,7 +231,7 @@ computer, so type `CTRL-D` to terminate it.
 
 If you do not have access to a high-performance workstation or server,
 it is still possible to do computationally intensive phylogenetic
-analyses using [CIPRES](https://www.phylo.org), an online resource
+analyses using [__CIPRES__](https://www.phylo.org), an online resource
 funded by the US National Science Foundation. In this section we will
 go through the process of submitting our `Acer-combined.nex` analysis
 to CIPRES.
@@ -240,6 +240,6 @@ to CIPRES.
 
 	* [Register](https://www.phylo.org/portal2/register.action) for an
       account, or just click
-      [Proceed without Registering]((https://www.phylo.org/portal2/guestLogin.action)
+      [Proceed without Registering](https://www.phylo.org/portal2/guestLogin.action)
 
 2. 
