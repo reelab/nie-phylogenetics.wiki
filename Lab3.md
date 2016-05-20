@@ -341,4 +341,7 @@ it.
    the chain by the amount of autocorrelation between samples.
 
 	__In phylognetics, the general rule of thumb is that ESS should be
-    greater than 200 for all parameter estimates.__
+    greater than 200 for all parameter estimates.__ Notice that for
+    the second run, shown above, the log-likelihood ESS is 141. This
+    means the run was perhaps too short. However, combining both runs
+    increases the ESS value to 336.
