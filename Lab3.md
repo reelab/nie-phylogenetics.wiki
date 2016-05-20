@@ -203,11 +203,14 @@ analysis:
 
 	mcmc
 
-Finally, after the analysis has completed, to summarize the posterior
+After the analysis has completed, to summarize the posterior
 distribution of trees, use the `sumt` command:
 
 	sumt filename=mrbayes.Acer-combined nruns=2 relburnin=yes burninfrac=0.25;
 
+Finally, don't forget to close the `MRBAYES` block:
+
+	END;
 
 
 ## 2. Test the Nexus file
