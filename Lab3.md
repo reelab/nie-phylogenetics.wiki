@@ -325,3 +325,5 @@ it.
 
 	__Note__: change the file selector to show all files. Select both
     files by pressing `CTRL` while clicking them.
+
+![](https://dl.dropboxusercontent.com/s/0mjwhqco09si9pd/tracer-select-multi.svg)
