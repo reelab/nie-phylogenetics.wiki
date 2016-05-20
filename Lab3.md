@@ -316,4 +316,9 @@ it.
 
 1. Open Tracer and choose *File > Import Trace File...*
 
-2. Select the MrBayes output files containing the 
+2. Select the MrBayes output files containing the parameter
+   samples. Since MrBayes ran 2 independent analyses, there will be 2
+   output files:
+
+	* `mrbayes.Acer-combined.run1.p`
+	* `mrbayes.Acer-combined.run2.p`
