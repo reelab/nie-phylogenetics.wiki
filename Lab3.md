@@ -311,8 +311,8 @@ use the program
 unzip the folder and double-click the `Tracer v1.6.exe` file inside
 it.
 
-	Note: you must have [Java](http://java.com/ko/download) installed
-    to run Tracer.
+	__Note:__ you must have [Java](http://java.com/ko/download)
+    installed to run Tracer.
 
 1. Open Tracer and choose *File > Import Trace File...*
 
