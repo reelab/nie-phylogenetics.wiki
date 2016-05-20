@@ -330,7 +330,15 @@ it.
 	![](https://dl.dropboxusercontent.com/s/0mjwhqco09si9pd/tracer-select-multi.svg)
 
 3. __Tracer__ shows the opened trace files, a list of the parameters
-   sampled, and a pane where one or more traces (parameters) can be
-   plotted in different ways.
+   sampled, and a pane where one or more parameters can be plotted in
+   different ways.
 
 	![](https://dl.dropboxusercontent.com/s/8k9l44rfzkokb14/tracer-main-window.svg)
+
+4. __Effective sample size (ESS)__. Notice the __ESS__ column in the
+   parameters (Traces) pane. This indicates how well the parameter was
+   sampled, and is calculated (more or less) by dividing the length of
+   the chain by the amount of autocorrelation between samples.
+
+	__In phylognetics, the general rule of thumb is that ESS should be
+    greater than 200 for all parameter estimates.__
