@@ -345,3 +345,9 @@ it.
     the second run, shown above, the log-likelihood ESS is 141. This
     means the run was perhaps too short. However, combining both runs
     increases the ESS value to 336.
+
+## 5. View the tree in FigTree
+
+[__FigTree__](http://tree.bio.ed.ac.uk/software/figtree) is a Java
+program by the same author as Tracer. Download and extract the zip
+file.
