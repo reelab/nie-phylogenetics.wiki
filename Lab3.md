@@ -292,7 +292,25 @@ to CIPRES.
     __View(2)__. From the __View Task Output__ page, choose __Select
     all__ files and click __Download Selected__.
 
+Without waiting for the run to finish, download the results files
+and place them in your `phylogeny` folder:
+
+* [__mrbayes.Acer-combined.zip__](https://dl.dropboxusercontent.com/s/hkcxt2m700ywtqw/mrbayes.Acer-combined.zip)
 
 
 ## 4. Check the results using Tracer
 
+To see summaries of the parameters estimated by MrBayes, *and* to
+check that the MCMC run achieved __convergence__---meaning stable
+sampling of the posterior distribution for all parameters---we will
+use the program
+[__Tracer__](http://tree.bio.ed.ac.uk/software/tracer). Download and
+unzip the folder and double-click the `Tracer v1.6.exe` file inside
+it.
+
+	Note: you must have [Java](http://java.com/ko/download) installed
+    to run Tracer.
+
+1. Open Tracer and choose *File > Import Trace File...*
+
+2. Select the MrBayes output files containing the 
