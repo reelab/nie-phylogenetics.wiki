@@ -358,8 +358,18 @@ In the previous section we used the `sumt` command in MrBayes to
 produce a consensus tree with posterior support values for clades. The
 tree is in the Nexus file `mrbayes.Acer-combined.con.tre`.
 
-__Open `mrbayes.Acer-combined.con.tre` in FigTree.__ 
+Open `mrbayes.Acer-combined.con.tre` in FigTree. The various controls
+for how the tree is displayed and what information is shown are along
+the top and left sides of the window.
 
+To expand the tree vertically, adjust __Expansion__ in the __Layout__
+panel.
 
-To view the
-posterior support values for clades
+To view the posterior support values for clades, expand and check the
+__Branch labels__ side panel. For __Display:__ select `prob(percent)`
+(or `prob` with 2 significant digits).
+
+To find our species of interest, *Acer triflorum*, use the search bar
+in the top right corner.
+
+![](https://dl.dropboxusercontent.com/s/cgiavrpi8dnfxva/figtree-main.svg)
