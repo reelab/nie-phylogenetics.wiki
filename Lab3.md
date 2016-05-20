@@ -322,3 +322,6 @@ it.
 
 	* `mrbayes.Acer-combined.run1.p`
 	* `mrbayes.Acer-combined.run2.p`
+
+	__Note__: change the file selector to show all files. Select both
+    files by pressing `CTRL` while clicking them.
