@@ -317,8 +317,9 @@ it.
 1. Open Tracer and choose *File > Import Trace File...*
 
 2. Select the MrBayes output files containing the parameter
-   samples. Since MrBayes ran 2 independent analyses, there will be 2
-   output files:
+   samples. These are called __trace files__ because they trace the
+   path of the MCMC run through parameter space. Since MrBayes ran 2
+   independent analyses, there will be 2 trace files:
 
 	* `mrbayes.Acer-combined.run1.p`
 	* `mrbayes.Acer-combined.run2.p`
@@ -327,3 +328,9 @@ it.
     files by pressing `CTRL` while clicking them.
 
 ![](https://dl.dropboxusercontent.com/s/0mjwhqco09si9pd/tracer-select-multi.svg)
+
+3. __Tracer__ shows the opened trace files, a list of the parameters
+   sampled, and a pane where one or more traces (parameters) can be
+   plotted in different ways.
+
+![](https://dl.dropboxusercontent.com/s/8k9l44rfzkokb14/tracer-main-window.svg)
