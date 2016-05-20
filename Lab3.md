@@ -327,10 +327,10 @@ it.
 	__Note__: change the file selector to show all files. Select both
     files by pressing `CTRL` while clicking them.
 
-![](https://dl.dropboxusercontent.com/s/0mjwhqco09si9pd/tracer-select-multi.svg)
+	![](https://dl.dropboxusercontent.com/s/0mjwhqco09si9pd/tracer-select-multi.svg)
 
 3. __Tracer__ shows the opened trace files, a list of the parameters
    sampled, and a pane where one or more traces (parameters) can be
    plotted in different ways.
 
-![](https://dl.dropboxusercontent.com/s/8k9l44rfzkokb14/tracer-main-window.svg)
+	![](https://dl.dropboxusercontent.com/s/8k9l44rfzkokb14/tracer-main-window.svg)
