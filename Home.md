@@ -58,12 +58,11 @@ The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, an
 
 ### Lecture/discussion
 
-* maximum likelihood vs Bayesian inference
-* Markov Chain Monte Carlo (MCMC)
+_No lecture_
 
 ### Computer exercises
 
-* MrBayes
+* [Lab3: MrBayes, CIPRES, Tracer, FigTree](Lab3)
 
 ## 5. Bayesian inference: molecular clocks and clade age estimation
 
