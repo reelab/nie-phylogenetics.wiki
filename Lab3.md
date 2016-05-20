@@ -5,6 +5,7 @@ Today we will learn:
 * basic MCMC analysis using MrBayes
 * use of the CIPRES computing cluster
 * summarizing the output of MrBayes using Tracer
+* view the consensus tree in Figtree
 
 [__MrBayes__](http://mrbayes.sourceforge.net) was the first widely
 used program for Bayesian phylogenetic inference, and continues to be
@@ -21,6 +22,11 @@ Foundation.
 program for analyzing the results of Bayesian phylogenetic analyses.
 
 * Download Tracer: [Tracer v1.6.zip](http://tree.bio.ed.ac.uk/download.html?name=tracer&id=88&num=2)
+
+[__FigTree__](http://tree.bio.ed.ac.uk/software/figtree) is a Java
+program for viewing phylogenetic trees by the same author as Tracer.
+
+* Download Figtree: [FigTree v1.4.2.zip](http://tree.bio.ed.ac.uk/download.html?name=figtree&id=90&num=2)
 
 ## 1. Prepare the data for MrBayes
 
@@ -348,6 +354,12 @@ it.
 
 ## 5. View the tree in FigTree
 
-[__FigTree__](http://tree.bio.ed.ac.uk/software/figtree) is a Java
-program by the same author as Tracer. Download and extract the zip
-file.
+In the previous section we used the `sumt` command in MrBayes to
+produce a consensus tree with posterior support values for clades. The
+tree is in the Nexus file `mrbayes.Acer-combined.con.tre`.
+
+__Open `mrbayes.Acer-combined.con.tre` in FigTree.__ 
+
+
+To view the
+posterior support values for clades
