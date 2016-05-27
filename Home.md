@@ -74,7 +74,9 @@ _No lecture_
 
 ### Computer exercises
 
-* BEAST
+* BEAST2: we will follow this tutorial:
+
+    	https://github.com/CompEvol/beast2/blob/master/doc/tutorials/DivergenceDating/DivergenceDatingTutorialv2.0.3.pdf?raw=true
 
 ## 6. The comparative method
 
