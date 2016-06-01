@@ -66,7 +66,7 @@ _No lecture_
 
 ## 5. Bayesian inference: molecular clocks and clade age estimation
 
-### Lecture/discussion
+### Lecture/discussion [slides](https://dl.dropboxusercontent.com/s/7rvdbfaftistgkz/lecture4.pdf)
 
 * molecular clocks: theory and practice
 * relaxed molecular clock models
