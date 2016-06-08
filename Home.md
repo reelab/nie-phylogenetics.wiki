@@ -82,24 +82,11 @@ _No lecture_
 
 ### Lecture/discussion
 
-* models of continuous trait evolution
-
-    * Brownian motion
-    * Ornstein-Uhlenbeck process
-    * phylogenetic signal: Pagel's λ, Blomberg's K
-
-* correlated evolution: independent contrasts
+* adaptation
+* models of continuous character evolution
+* the comparative method: independent contrasts
 
 ### Computer exercises
 
-* independent contrasts and phylogenetic signal in R
-
-## 7. Phylogeny and community ecology
-
-### Lecture/discussion
-
-* metrics for phylogenetic relatedness within and between communities
-
-### Computer exercises
-
-* community relatedness in Dendropy
+* Ivy demonstration: adding bootstrap and posterior support values to the same tree
+* work on your own data
