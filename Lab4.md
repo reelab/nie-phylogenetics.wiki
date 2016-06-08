@@ -6,4 +6,4 @@ We will use my Python package [Ivy](https://github.com/rhr/ivy).
 
 ## Install Ivy
 
-If you have not done so already, install Python: see [Software-we-will-use].
+If you have not done so already, install Python: see [here](Software-we-will-use).
