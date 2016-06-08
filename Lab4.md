@@ -18,6 +18,6 @@ pip install https://github.com/rhr/ivy/archive/master.zip
 
 * Download the script here:
 
-[__annotate-tree.py__](https://dl.dropboxusercontent.com/s/vmfjyxvm0sayo2i/annotate-tree.py)
+    [__annotate-tree.py__](https://dl.dropboxusercontent.com/s/vmfjyxvm0sayo2i/annotate-tree.py)
 
-	and place it in the folder where you saved the results from the RAxML and MrBayes analyses.
+and place it in the folder where you saved the results from the RAxML and MrBayes analyses.
