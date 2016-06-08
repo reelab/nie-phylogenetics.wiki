@@ -8,8 +8,14 @@ We will use my Python package [Ivy](https://github.com/rhr/ivy).
 
 1. If you have not done so already, install Python: see the [Software page](Software-we-will-use).
 
-2. Re-install __Ivy__ (to get the latest version):
+2. Re-install Ivy (to get the latest version). Open a command prompt and run the following command:
 
 ```bash
 pip install https://github.com/rhr/ivy/archive/master.zip
 ```
+
+## Get the script
+
+* Download the script here:
+
+    [__annotate-tree.py__](https://dl.dropboxusercontent.com/s/vmfjyxvm0sayo2i/annotate-tree.py)
