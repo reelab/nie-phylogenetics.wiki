@@ -10,6 +10,6 @@ We will use my Python package [Ivy](https://github.com/rhr/ivy).
 
 2. Re-install __Ivy__:
 
-	```bash
+```bash
 	pip install https://github.com/rhr/ivy/archive/master.zip
-	```
+```
