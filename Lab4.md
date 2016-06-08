@@ -2,7 +2,10 @@
 
 Today we will learn how to annotate a tree figure with information from different tree files - specifically, to show both __bootstrap__ and __posterior support__ values on the same tree.
 
-We will use my Python package [Ivy](https://github.com/rhr/ivy).
+As an example, we will use the maximum-likelihood tree from our previous RAxML analysis of the _Acer_ data set. We will show this tree with the RAxML bootstrap values and the posterior support values from MrBayes drawn on the branches.
+
+To accomplish this, we will use my Python package
+[Ivy](https://rhr.github.io/ivy).
 
 ## Install Ivy
 
@@ -21,3 +24,13 @@ pip install https://github.com/rhr/ivy/archive/master.zip
     [__annotate-tree.py__](https://dl.dropboxusercontent.com/s/vmfjyxvm0sayo2i/annotate-tree.py)
 
 	and place it in the folder where you saved the results from the RAxML and MrBayes analyses.
+
+## Get the tree files (if you didn't save them)
+
+* We will use the maximum-likelihood tree from RAxML:
+
+    [RAxML_bipartitions.Acer-combined.tre](https://dl.dropboxusercontent.com/s/9pqjyrw5jm06rhc/RAxML_bipartitions.Acer-combined.tre)
+
+    and the majority-rule consensus tree from MrBayes, which contains posterior support values embedded as comments in the Nexus file:
+
+    [mrbayes.Acer-combined.con.tre](https://dl.dropboxusercontent.com/s/nd7xooyodg6dffj/mrbayes.Acer-combined.con.tre)
