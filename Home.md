@@ -3,9 +3,10 @@
 The course will provide an introduction to phylogenetic methods, emphasizing their application to ecological research. The main topics will cover:
 
 * basic tree reconstruction from DNA sequence data
-* sources of phylogenetic information
+    * maximum-likelihood and Bayesian inference
+* divergence-time estimation using molecular clocks
 * comparative analysis of phenotypic traits
-* metrics for studies of community assembly and conservation
+* introduction to phylogenetics software and scripting
 
 The format will be 2-hour sessions: 30--45 minutes of lecture and discussion, and 75--90 minutes of hands-on computer exercises and tutorials.
 
