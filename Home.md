@@ -80,7 +80,7 @@ _No lecture_
 
 ## 6. The comparative method
 
-### Lecture/discussion
+### Lecture/discussion [slides](https://dl.dropboxusercontent.com/s/glyis4j8d1ydkd0/lecture5.pdf)
 
 * adaptation
 * models of continuous character evolution
@@ -88,5 +88,5 @@ _No lecture_
 
 ### Computer exercises
 
-* Ivy demonstration: adding bootstrap and posterior support values to the same tree
+* [Ivy demonstration: adding bootstrap and posterior support values to the same tree](Lab4)
 * work on your own data
