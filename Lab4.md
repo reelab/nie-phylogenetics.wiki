@@ -43,7 +43,9 @@ pip install https://github.com/rhr/ivy/archive/master.zip
 
 3. Navigate to the folder containing the script and the tree files. (Remember: you can type `TAB` to autocomplete the folder name.)
 
+    ```bash
     cd phylogeny/
+    ````
 
 We will copy and paste the code interactively to understand how it works.
 
