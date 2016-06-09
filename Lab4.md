@@ -19,21 +19,21 @@ pip install https://github.com/rhr/ivy/archive/master.zip
 
 ## Get the script
 
-* Download the script here:
+Download the script here:
 
-    [__annotate-tree.py__](https://dl.dropboxusercontent.com/s/vmfjyxvm0sayo2i/annotate-tree.py)
+* [__annotate-tree.py__](https://dl.dropboxusercontent.com/s/vmfjyxvm0sayo2i/annotate-tree.py)
 
-	and place it in the folder where you saved the results from the RAxML and MrBayes analyses.
+and place it in the folder where you saved the results from the RAxML and MrBayes analyses.
 
 ## Get the tree files (if you didn't save them)
 
-* We will use the maximum-likelihood tree from RAxML:
+We will use the maximum-likelihood tree from RAxML:
 
-    [RAxML_bipartitions.Acer-combined.tre](https://dl.dropboxusercontent.com/s/9pqjyrw5jm06rhc/RAxML_bipartitions.Acer-combined.tre)
+* [RAxML_bipartitions.Acer-combined.tre](https://dl.dropboxusercontent.com/s/9pqjyrw5jm06rhc/RAxML_bipartitions.Acer-combined.tre)
 
-    and the majority-rule consensus tree from MrBayes, which contains posterior support values embedded as comments in the Nexus file:
+and the majority-rule consensus tree from MrBayes, which contains posterior support values embedded as comments in the Nexus file:
 
-    [mrbayes.Acer-combined.con.tre](https://dl.dropboxusercontent.com/s/nd7xooyodg6dffj/mrbayes.Acer-combined.con.tre)
+* [mrbayes.Acer-combined.con.tre](https://dl.dropboxusercontent.com/s/nd7xooyodg6dffj/mrbayes.Acer-combined.con.tre)
 
 ## Understanding the script
 
