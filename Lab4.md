@@ -34,3 +34,19 @@ pip install https://github.com/rhr/ivy/archive/master.zip
     and the majority-rule consensus tree from MrBayes, which contains posterior support values embedded as comments in the Nexus file:
 
     [mrbayes.Acer-combined.con.tre](https://dl.dropboxusercontent.com/s/nd7xooyodg6dffj/mrbayes.Acer-combined.con.tre)
+
+## Understanding the script
+
+1. Open the script in a text editor, e.g., `Notepad++`.
+
+2. Open a command prompt and start `ipython`.
+
+3. Navigate to the folder containing the script and the tree files. (Remember: you can type `TAB` to autocomplete the folder name.)
+
+    cd phylogeny/
+
+We will copy and paste the code interactively to understand how it works.
+
+```python
+from ivy.interactive import *
+```
