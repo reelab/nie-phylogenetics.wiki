@@ -1,6 +1,6 @@
 ## Overview
 
-The course will provide an introduction to phylogenetic methods, emphasizing their application to ecological research. The main topics will cover:
+The course will provide an introduction to phylogenetic methods. The main topics will cover:
 
 * basic tree reconstruction from DNA sequence data
     * maximum-likelihood and Bayesian inference
